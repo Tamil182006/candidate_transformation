@@ -1,0 +1,804 @@
+[
+    {
+        "full_name": "Amit Patel",
+        "primary_email": "amit.patel@gmail.com",
+        "phone": "+919876543210",
+        "skills": [
+            "Agile Methodologies",
+            "Spring Boot",
+            "Node.js",
+            "Python Programming",
+            "SQL",
+            "his skills in Sys Design",
+            "AWS",
+            "and Docker"
+        ],
+        "overall_confidence": 0.77
+    },
+    {
+        "full_name": "Sneha Iyer",
+        "primary_email": "sneha.iyer89@outlook.com",
+        "phone": "+919123456780",
+        "skills": [
+            "Agile Methodologies",
+            "Node.js",
+            "Java",
+            "Python Programming",
+            "MongoDB",
+            "Python Prog",
+            "Agile",
+            "and SQL"
+        ],
+        "overall_confidence": 0.77
+    },
+    {
+        "full_name": "Arjun Nair",
+        "primary_email": "anair.dev@yahoo.com",
+        "phone": "+918765432109",
+        "skills": [
+            "Agile Methodologies",
+            "SQL",
+            "Spring Boot",
+            "Kubernetes",
+            "Node.js",
+            "Sys Design",
+            "MongoDB",
+            "C++",
+            "Python Prog",
+            "and Spring Boot"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Arjun Nair",
+        "primary_email": "anair.dev@yahoo.com",
+        "phone": "+918765432109",
+        "skills": [
+            "AWS",
+            "Node.js",
+            "Agile Methodologies",
+            "Java",
+            "React",
+            "React but lacks hands-on in Java"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Priya Singh",
+        "primary_email": "priya.s.dev@gmail.com",
+        "phone": "+917654321098",
+        "skills": [
+            "Agile Methodologies",
+            "Kubernetes",
+            "C++",
+            "Python Programming",
+            "Java",
+            "Sys Design",
+            "Agile",
+            "SQL",
+            "and Python Prog"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Rahul Verma",
+        "primary_email": "rahul.v@gmail.com",
+        "phone": null,
+        "skills": [
+            "Agile Methodologies",
+            "Python Programming",
+            "Spring Boot",
+            "Java",
+            "Node.js",
+            "opportunities with Rahul Verma",
+            "a Backend Developer at Freshworks"
+        ],
+        "overall_confidence": 0.79
+    },
+    {
+        "full_name": "Sanjay Kumar Sharma",
+        "primary_email": "sanjay.ks@hotmail.com",
+        "phone": "+919988776655",
+        "skills": [
+            "React",
+            "Kubernetes",
+            "SQL",
+            "Agile Methodologies",
+            "AWS",
+            "include Java",
+            "Spring Boot",
+            "Python",
+            "and C++"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Neha Gupta",
+        "primary_email": "neha.g.code@gmail.com",
+        "phone": null,
+        "skills": [
+            "Spring Boot",
+            "React",
+            "C++",
+            "Agile Methodologies",
+            "System Design",
+            "Agile",
+            "Python",
+            "SQL",
+            "and Node"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Vikram Desai",
+        "primary_email": "vikram.desai@gmail.com",
+        "phone": "+919876512340",
+        "skills": [
+            "Node.js",
+            "AWS",
+            "Agile Methodologies",
+            "C++",
+            "MongoDB",
+            "Python Prog",
+            "Python",
+            "Spring Boot",
+            "Sys Design",
+            "and Java"
+        ],
+        "overall_confidence": 0.76
+    },
+    {
+        "full_name": "Ananya Krishnan",
+        "primary_email": "ananya.k@yahoo.co.in",
+        "phone": "+918123456789",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "Agile Methodologies",
+            "AWS",
+            "Node.js",
+            "SQL",
+            "Python Prog",
+            "React",
+            "and Python"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Rohan Mehta",
+        "primary_email": "rmk.mehta@gmail.com",
+        "phone": "+917890123456",
+        "skills": [
+            "React",
+            "Node.js",
+            "Agile Methodologies",
+            "Spring Boot",
+            "C++",
+            "Node but lacks hands-on in MongoDB"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Kiran Rao",
+        "primary_email": "kiran.rao99@gmail.com",
+        "phone": "+919012345678",
+        "skills": [
+            "C++",
+            "Kubernetes",
+            "Java",
+            "Agile Methodologies",
+            "React",
+            "Docker",
+            "MongoDB",
+            "AWS",
+            "and Python"
+        ],
+        "overall_confidence": 0.77
+    },
+    {
+        "full_name": "Pooja Nair",
+        "primary_email": "pooja.nair@outlook.com",
+        "phone": "+919112233445",
+        "skills": [
+            "Spring Boot",
+            "Java",
+            "Docker",
+            "MongoDB",
+            "Agile Methodologies",
+            "include Java",
+            "Python",
+            "React",
+            "and Node"
+        ],
+        "overall_confidence": 0.77
+    },
+    {
+        "full_name": "Manish Tiwari",
+        "primary_email": "manish.t@gmail.com",
+        "phone": "+918223344556",
+        "skills": [
+            "SQL",
+            "Agile Methodologies",
+            "Java",
+            "System Design",
+            "C++",
+            "SQL but lacks hands-on in MongoDB"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Divya Joshi",
+        "primary_email": "divya.joshi@yahoo.com",
+        "phone": "+917334455667",
+        "skills": [
+            "React",
+            "SQL",
+            "C++",
+            "Python Programming",
+            "Agile Methodologies",
+            "Node.js",
+            "Sys Design",
+            "Agile",
+            "and K8s"
+        ],
+        "overall_confidence": 0.77
+    },
+    {
+        "full_name": "Karthik Natarajan",
+        "primary_email": "knatarajan@gmail.com",
+        "phone": "+919445566778",
+        "skills": [
+            "AWS",
+            "Agile Methodologies",
+            "React",
+            "Spring Boot",
+            "Node.js",
+            "Python Prog but lacks hands-on in Sys Design"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Meera Menon",
+        "primary_email": "meera.menon@hotmail.com",
+        "phone": "+918556677889",
+        "skills": [
+            "Node.js",
+            "Agile Methodologies",
+            "SQL",
+            "AWS",
+            "Java",
+            "Python Prog",
+            "Python",
+            "and Agile"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Pradeep Kumar",
+        "primary_email": "pradeep.k.dev@gmail.com",
+        "phone": "+917667788990",
+        "skills": [
+            "Java",
+            "React",
+            "Agile Methodologies",
+            "C++",
+            "Spring Boot",
+            "Java but lacks hands-on in React"
+        ],
+        "overall_confidence": 0.8
+    },
+    {
+        "full_name": "Sunita Sharma",
+        "primary_email": "sunita.sharma@gmail.com",
+        "phone": "+919778899001",
+        "skills": [
+            "SQL",
+            "Docker",
+            "MongoDB",
+            "Agile Methodologies",
+            "AWS",
+            "are K8s",
+            "React",
+            "C++",
+            "Agile",
+            "and Python Prog"
+        ],
+        "overall_confidence": 0.79
+    },
+    {
+        "full_name": "Yash Agarwal",
+        "primary_email": "yash.agarwal@yahoo.com",
+        "phone": "+918889900112",
+        "skills": [
+            "C++",
+            "Spring Boot",
+            "AWS",
+            "Agile Methodologies",
+            "Python Programming",
+            "Sys Design",
+            "Docker",
+            "and Node"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Kavya Pillai",
+        "primary_email": "kavya.pillai@gmail.com",
+        "phone": "+917990011223",
+        "skills": [
+            "Agile Methodologies",
+            "Python Programming",
+            "AWS",
+            "Java",
+            "Node.js",
+            "MongoDB but lacks hands-on in React"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Manoj Bhat",
+        "primary_email": "manoj.bhat@outlook.com",
+        "phone": "+919001122334",
+        "skills": [
+            "System Design",
+            "MongoDB",
+            "Agile Methodologies",
+            "Kubernetes",
+            "Spring Boot",
+            "Sys Design",
+            "Java",
+            "Docker",
+            "AWS",
+            "and Agile"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Aishwarya Raman",
+        "primary_email": "aishwarya.r@gmail.com",
+        "phone": "+918112233445",
+        "skills": [
+            "Docker",
+            "System Design",
+            "AWS",
+            "Agile Methodologies",
+            "MongoDB",
+            "include Spring Boot",
+            "SQL",
+            "Agile",
+            "React",
+            "and AWS"
+        ],
+        "overall_confidence": 0.77
+    },
+    {
+        "full_name": "Abhishek Singh",
+        "primary_email": "abhishek.singh@yahoo.co.in",
+        "phone": "+917223344556",
+        "skills": [
+            "AWS",
+            "Java",
+            "Python Programming",
+            "Agile Methodologies",
+            "Docker",
+            "Spring Boot but lacks hands-on in Sys Design"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Shreya Das",
+        "primary_email": "shreya.das@gmail.com",
+        "phone": "+919334455667",
+        "skills": [
+            "SQL",
+            "Agile Methodologies",
+            "Kubernetes",
+            "Node.js",
+            "React",
+            "Docker",
+            "Python Prog",
+            "Python",
+            "and Spring Boot"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Vivek Nambiar",
+        "primary_email": "vivek.nambiar@hotmail.com",
+        "phone": "+918445566778",
+        "skills": [
+            "React",
+            "Node.js",
+            "Java",
+            "Agile Methodologies",
+            "Docker",
+            "Python but lacks hands-on in React"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Ritu Yadav",
+        "primary_email": "ritu.yadav@gmail.com",
+        "phone": "+917556677889",
+        "skills": [
+            "Docker",
+            "Agile Methodologies",
+            "Python Programming",
+            "MongoDB",
+            "SQL",
+            "React",
+            "Java",
+            "AWS",
+            "and K8s"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Akash Jain",
+        "primary_email": "akash.jain@gmail.com",
+        "phone": "+919667788990",
+        "skills": [
+            "Node.js",
+            "C++",
+            "Agile Methodologies",
+            "Python Programming",
+            "SQL",
+            "MongoDB but lacks hands-on in Spring Boot"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Nidhi Kapoor",
+        "primary_email": "nidhi.kapoor@yahoo.com",
+        "phone": "+918778899001",
+        "skills": [
+            "MongoDB",
+            "React",
+            "Python Programming",
+            "C++",
+            "Agile Methodologies",
+            "SQL",
+            "Sys Design",
+            "and K8s"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Sandeep Mishra",
+        "primary_email": "sandeep.mishra@outlook.com",
+        "phone": "+917889900112",
+        "skills": [
+            "Java",
+            "System Design",
+            "Docker",
+            "Node.js",
+            "Agile Methodologies",
+            "include SQL",
+            "Python",
+            "React",
+            "Agile",
+            "and Node"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Anjali Saxena",
+        "primary_email": "anjali.saxena@gmail.com",
+        "phone": "+919990011223",
+        "skills": [
+            "C++",
+            "System Design",
+            "Docker",
+            "Agile Methodologies",
+            "Spring Boot",
+            "Sys Design but lacks hands-on in Python"
+        ],
+        "overall_confidence": 0.82
+    },
+    {
+        "full_name": "Naveen Kumar",
+        "primary_email": "naveen.kumar@hotmail.com",
+        "phone": "+918001122334",
+        "skills": [
+            "Agile Methodologies",
+            "React",
+            "Kubernetes",
+            "Docker",
+            "SQL",
+            "C++",
+            "Spring Boot",
+            "Python Prog",
+            "and Node"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Swati Patil",
+        "primary_email": "swati.patil@gmail.com",
+        "phone": "+917112233445",
+        "skills": [
+            "Agile Methodologies",
+            "Java",
+            "System Design",
+            "C++",
+            "Node.js",
+            "React but lacks hands-on in Sys Design"
+        ],
+        "overall_confidence": 0.8
+    },
+    {
+        "full_name": "Deepak Reddy",
+        "primary_email": "deepak.reddy@gmail.com",
+        "phone": "+919223344556",
+        "skills": [
+            "C++",
+            "React",
+            "Agile Methodologies",
+            "SQL",
+            "Kubernetes",
+            "AWS",
+            "MongoDB",
+            "and Sys Design"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Harini Srinivasan",
+        "primary_email": "harini.s@yahoo.com",
+        "phone": "+918334455667",
+        "skills": [
+            "React",
+            "Java",
+            "Spring Boot",
+            "SQL",
+            "Agile Methodologies",
+            "MongoDB but lacks hands-on in Python"
+        ],
+        "overall_confidence": 0.82
+    },
+    {
+        "full_name": "Suraj Shetty",
+        "primary_email": "suraj.shetty@outlook.com",
+        "phone": "+917445566778",
+        "skills": [
+            "Node.js",
+            "MongoDB",
+            "AWS",
+            "SQL",
+            "Agile Methodologies",
+            "Python Prog",
+            "Kubernetes",
+            "Spring Boot",
+            "and C++"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Gayatri Venkat",
+        "primary_email": "gayatri.v@gmail.com",
+        "phone": "+919556677889",
+        "skills": [
+            "AWS",
+            "Agile Methodologies",
+            "SQL",
+            "System Design",
+            "Python Programming",
+            "are K8s",
+            "MongoDB",
+            "React",
+            "Python Prog",
+            "and Agile"
+        ],
+        "overall_confidence": 0.76
+    },
+    {
+        "full_name": "Ravi Teja",
+        "primary_email": "ravi.teja@gmail.com",
+        "phone": "+918667788990",
+        "skills": [
+            "Java",
+            "Agile Methodologies",
+            "Python Programming",
+            "C++",
+            "Docker",
+            "Kubernetes",
+            "MongoDB",
+            "Sys Design",
+            "and Java"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Smriti Pandey",
+        "primary_email": "smriti.pandey@hotmail.com",
+        "phone": "+917778899001",
+        "skills": [
+            "System Design",
+            "Agile Methodologies",
+            "React",
+            "Docker",
+            "C++",
+            "React but lacks hands-on in SQL"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Pratik Deshmukh",
+        "primary_email": "pratik.d@gmail.com",
+        "phone": "+919889900112",
+        "skills": [
+            "Node.js",
+            "System Design",
+            "Java",
+            "AWS",
+            "Agile Methodologies",
+            "SQL",
+            "Python Prog",
+            "Agile",
+            "React",
+            "and Docker"
+        ],
+        "overall_confidence": 0.77
+    },
+    {
+        "full_name": "Lakshmi Narayanan",
+        "primary_email": "lakshmi.n@yahoo.co.in",
+        "phone": "+918990011223",
+        "skills": [
+            "Docker",
+            "React",
+            "Agile Methodologies",
+            "MongoDB",
+            "Python Programming",
+            "AWS but lacks hands-on in Python"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Ashwin Gopal",
+        "primary_email": "ashwin.g@gmail.com",
+        "phone": "+917001122334",
+        "skills": [
+            "Docker",
+            "Agile Methodologies",
+            "MongoDB",
+            "Java",
+            "Python Programming",
+            "Python",
+            "Kubernetes",
+            "Sys Design",
+            "and MongoDB"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Radhika Menon",
+        "primary_email": "radhika.m@outlook.com",
+        "phone": "+919113344556",
+        "skills": [
+            "Agile Methodologies",
+            "Node.js",
+            "MongoDB",
+            "Python Programming",
+            "System Design",
+            "are AWS",
+            "Docker",
+            "Java",
+            "Sys Design",
+            "and Python"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Vishal Thakur",
+        "primary_email": "vishal.t@gmail.com",
+        "phone": "+918224455667",
+        "skills": [
+            "Agile Methodologies",
+            "C++",
+            "MongoDB",
+            "System Design",
+            "Docker",
+            "Docker but lacks hands-on in Agile"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Ankita Deshpande",
+        "primary_email": "ankita.d@gmail.com",
+        "phone": "+917335566778",
+        "skills": [
+            "Docker",
+            "Python Programming",
+            "Java",
+            "Agile Methodologies",
+            "Spring Boot",
+            "Kubernetes",
+            "React",
+            "AWS",
+            "Agile",
+            "and Sys Design"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Sameer Kulkarni",
+        "primary_email": "sameer.kulkarni@hotmail.com",
+        "phone": "+919446677889",
+        "skills": [
+            "SQL",
+            "Docker",
+            "System Design",
+            "Python Programming",
+            "Agile Methodologies",
+            "Agile but lacks hands-on in AWS"
+        ],
+        "overall_confidence": 0.82
+    },
+    {
+        "full_name": "Megha Soni",
+        "primary_email": "megha.soni@yahoo.com",
+        "phone": "+918557788990",
+        "skills": [
+            "Spring Boot",
+            "AWS",
+            "SQL",
+            "Java",
+            "Agile Methodologies",
+            "Agile",
+            "Node.js",
+            "MongoDB",
+            "Docker",
+            "and Java"
+        ],
+        "overall_confidence": 0.78
+    },
+    {
+        "full_name": "Tarun Chawla",
+        "primary_email": "tarun.chawla@gmail.com",
+        "phone": "+917668899001",
+        "skills": [
+            "MongoDB",
+            "Agile Methodologies",
+            "C++",
+            "React",
+            "SQL",
+            "React but lacks hands-on in K8s"
+        ],
+        "overall_confidence": 0.81
+    },
+    {
+        "full_name": "Sonal Rane",
+        "primary_email": "sonal.rane@gmail.com",
+        "phone": "+919779900112",
+        "skills": [
+            "Agile Methodologies",
+            "System Design",
+            "Spring Boot",
+            "React",
+            "SQL",
+            "are Python",
+            "Kubernetes",
+            "Sys Design",
+            "and Docker"
+        ],
+        "overall_confidence": 0.79
+    },
+    {
+        "full_name": "Karan Malhotra",
+        "primary_email": "karan.m@outlook.com",
+        "phone": "+918880011223",
+        "skills": [
+            "MongoDB",
+            "Spring Boot",
+            "AWS",
+            "Agile Methodologies",
+            "Kubernetes",
+            "React",
+            "Java",
+            "SQL",
+            "and Node"
+        ],
+        "overall_confidence": 0.76
+    }
+]

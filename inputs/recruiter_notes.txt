@@ -1,0 +1,199 @@
+Candidate: Amit Patel
+
+Had a very articulate and clear discussion with Amit Patel today. He is presently employed at Google India as a Software Engineer. Amit completed his B.Tech at Manipal and has a good academic background. We discussed his skills in Sys Design, Node, Spring Boot, AWS, and Docker. He claims to be strong in Sys Design but lacks hands-on in Node. He is a fast learner, though he struggles with legacy code. He is looking for a step up in his career, having been last promoted 3 years ago, and currently mentors 2 juniors. He prefers a role in Noida and is open to relocation. He has a 60 days notice period and expects a CTC of 31 LPA. He holds no certifications. His email is amit.patel@gmail.com and his phone number is 9876543210. You can view his profile at linkedin.com/in/amitpatel and github.com/amitpatel.
+
+Candidate: Sneha Iyer
+
+Sneha Iyer is currently working as a Senior Software Engineer at MSFT. Her communication was average, a bit hesitant. She has a B.Tech from SRM and a good academic background. She holds an AWS Certified Solutions Architect certification. She mentioned experience in Python Prog, Java, Node, Agile, and SQL. She seems strong in Python Prog but lacks hands-on in Java. As a fast learner, her weakness is being a bit theoretical. She is looking for a step up and was last promoted 1 years ago. She is currently an individual contributor. Her preferred location is Chennai, and she is open to relocation. Her expected CTC is 22 LPA and she has a 15 days notice period. Her contact details are sneha.iyer89@outlook.com and 9123456780. Her links are linkedin.com/in/snehaiyer and github.com/snehaiyer.
+
+Candidate: Arjun Nair
+
+Spoke with Arjun Nair, an SDE II at Amazon Dev Center. His communication is fair, though he needs some prompting to elaborate. He has a B.Tech from NIT with a good academic background and holds a Scrum Master certification. We discussed Sys Design, MongoDB, C++, Python Prog, and Spring Boot. He claims to be strong in Sys Design but lacks hands-on in MongoDB. His strength is debugging, but he struggles with legacy code. He is looking for a tech lead role and was last promoted 1 years ago. He is an individual contributor currently. He prefers Pune and is open to relocation. He has a 90 days (negotiable to 60) notice period and an expected CTC of 36 LPA. You can reach him at anair.dev@yahoo.com or +91 8765432109. His profiles are linkedin.com/in/arjunnair and github.com/arjunnair.
+
+Candidate: Arjun Nair
+
+Interviewed Arjun Nair, currently an SDE II at Amazon Web Services. He is a B.Tech graduate from Manipal with a good academic background and holds a Scrum Master certification. We covered his skills in React, Java, Agile, MongoDB, and Node. He claims to be strong in React but lacks hands-on in Java. His strength is problem solving, but he can be a bit theoretical. His communication is fair, needs some prompting to elaborate. He mentors 2 juniors and is looking for better comp, having been last promoted 1 years ago. His expected CTC is 58 LPA and notice period is 30 days. He prefers Noida and is open to relocation. Contact him at anair.dev@yahoo.com and 8765432109. Links: linkedin.com/in/arjunnair and github.com/arjunnair.
+
+Candidate: Priya Singh
+
+Priya Singh is a Frontend Engineer at Zoho. She is very articulate and clear. She has a B.Tech from Manipal, a good academic background, and a CKA certification. We discussed Sys Design, Agile, SQL, K8s, and Python Prog. She is strong in Sys Design but lacks hands-on in Agile. She is good at debugging, but she jumps around topics. She mentors 2 juniors and is looking for better comp. She was last promoted 4 years ago. She prefers Hyd and is not open to relocation. Her notice period is 30 days and expected CTC is 18 LPA. Contact her via priya.s.dev@gmail.com or 7654321098. View her profiles at linkedin.com/in/priyasingh and github.com/priyasingh.
+
+Candidate: Rahul Verma
+
+Discussed opportunities with Rahul Verma, a Backend Developer at Freshworks. He has an average comms, bit hesitant. He completed his B.Tech at a Local Engineering College and has a good academic background. He holds a CKA certification. His skills include Agile, Java, Sys Design, Docker, and Spring Boot. He claims to be strong in Agile but lacks hands-on in Java. He is a fast learner but struggles with legacy code. He has no direct reports but drives sprint planning and is looking for a step up. He was last promoted 2 years ago. He prefers Noida and is not open to relocation. His expected CTC is 25 LPA with a 15 days notice period. His email is rahul.v@gmail.com and phone is Missed/Not working. His links are linkedin.com/in/rahulverma and github.com/rahulverma.
+
+Candidate: Sanjay Kumar Sharma
+
+Sanjay Kumar Sharma is currently a Lead Developer at TCS. He is very articulate and clear. He has a B.Tech from VIT, a good academic background, and an AWS Certified Solutions Architect certification. His skills discussed include Java, Spring Boot, SQL, Python, and C++. He claims to be strong in Java but lacks hands-on in Spring Boot. His strength is debugging, but he struggles with legacy code. He mentors 2 juniors and is looking for a tech lead role. He was last promoted 4 years ago. He prefers Chennai and is not open to relocation. His notice period is Immediate and expected CTC is 53 LPA. Contact him at sanjay.ks@hotmail.com or +91 9988776655. Links: linkedin.com/in/sanjaykumarsharma and github.com/sanjaykumarsharma.
+
+Candidate: Neha Gupta
+
+Neha Gupta is presently a Junior SDE at Infosys. Her communication was average comms, bit hesitant. She has a B.Tech from NIT, a good academic background, and holds an Azure Fundamentals certification. We discussed Agile, Python, C++, SQL, and Node. She claims to be strong in Agile but lacks hands-on in Python. She is good at problem solving but needs more cloud exposure. She leads a team of 4 and is looking for better comp. She was last promoted 4 years ago. She expects 36 LPA and has a 60 days notice period. She prefers Pune and is open to relocation. Contact details: neha.g.code@gmail.com and +91-88AA-BBCC. Her profiles are linkedin.com/in/nehagupta and github.com/nehagupta.
+
+Candidate: Vikram Desai
+
+Vikram Desai is currently working as a Staff Software Engineer at Flipkart. He has excellent communication skills. He completed his B.Tech at VIT with a good academic background and has no certifications. We discussed Python Prog, Python, Spring Boot, Sys Design, and Java. He claims to be strong in Python Prog but lacks hands-on in Python. He is strong in System design but jumps around topics. He is an individual contributor looking for better comp. He was last promoted 4 years ago. He prefers Gurgaon and is open to relocation. He has a 90 days (negotiable to 60) notice period and expects 45 LPA. His email is vikram.desai@gmail.com and phone is 9876512340. Links: linkedin.com/in/vikramdesai and github.com/vikramdesai.
+
+Candidate: Ananya Krishnan
+
+Spoke with Ananya Krishnan, an SDE III at Swiggy. She is very articulate and clear. She has a B.Tech from Manipal, a good academic background, and a CKA certification. We discussed Node, SQL, Python Prog, React, and Python. She claims to be strong in Node but lacks hands-on in SQL. She is a fast learner but jumps around topics. She leads a team of 4 and is looking for a step up. She was last promoted 1 years ago. She prefers Gurgaon and is open to relocation. Her notice period is Immediate and expected CTC is 60 LPA. Contact her at ananya.k@yahoo.co.in or +91 8123456789. Her links are linkedin.com/in/ananyakrishnan and github.com/ananyakrishnan.
+
+Candidate: Rohan Mehta
+
+Rohan Mehta is currently a Full Stack Engineer at Zomato. He has excellent communication skills. He has a B.Tech from a Local Engineering College with a good academic background and holds a CKA certification. His skills include Node, MongoDB, Docker, Java, and Sys Design. He claims to be strong in Node but lacks hands-on in MongoDB. His strength is problem solving, but he is a bit theoretical. He mentors 2 juniors and is looking for a tech lead role. He was last promoted 1 years ago. He prefers Remote and is open to relocation. His expected CTC is 28 LPA with a 30 days notice period. Contact details: rmk.mehta@gmail.com and 7890123456. Links: linkedin.com/in/rohanmehta and github.com/rohanmehta.
+
+Candidate: Kiran Rao
+
+Kiran Rao is a Software Engineer at Wipro. He has excellent communication skills. He completed his B.Tech at BITS with a good academic background and holds an AWS Certified Solutions Architect certification. We discussed Docker, C++, MongoDB, AWS, and Python. He claims to be strong in Docker but lacks hands-on in C++. He is a fast learner, though a bit theoretical. He has no direct reports but drives sprint planning and is looking for better comp. He was last promoted 4 years ago. He prefers Chennai and is not open to relocation. He expects 31 LPA and has a 60 days notice period. Reach him at kiran.rao99@gmail.com and 9012345678. His profiles are linkedin.com/in/kiranrao and github.com/kiranrao.
+
+Candidate: Pooja Nair
+
+Pooja Nair is currently working as a Senior Software Engineer at HCLTech. Her communication is fair, needs some prompting to elaborate. She has a B.Tech from SRM with a good academic background and no certifications. Her skills discussed include Java, Spring Boot, Python, React, and Node. She claims to be strong in Java but lacks hands-on in Spring Boot. Her strength is problem solving, but she needs more cloud exposure. She is an individual contributor currently looking for a tech lead role. She was last promoted 2 years ago. She prefers Hyd and is open to relocation. Her notice period is 90 days (negotiable to 60) and expected CTC is 60 LPA. Email: pooja.nair@outlook.com. Phone: 9112233445. Links: linkedin.com/in/poojanair and github.com/poojanair.
+
+Candidate: Manish Tiwari
+
+Manish Tiwari is presently employed at Tech Mahindra as an SDE I. His communication was average comms, bit hesitant. He has a B.Tech from Manipal, a good academic background, and an AWS Certified Solutions Architect certification. His skills are SQL, MongoDB, Agile, Node, and Spring Boot. He claims to be strong in SQL but lacks hands-on in MongoDB. He is strong in System design, but he jumps around topics. He is an individual contributor looking for better comp. He was last promoted 1 years ago. He prefers Pune and is open to relocation. His notice period is 15 days and expected CTC is 26 LPA. Contact him at manish.t@gmail.com or 8223344556. His profiles are linkedin.com/in/manishtiwari and github.com/manishtiwari.
+
+Candidate: Divya Joshi
+
+Divya Joshi is an SDE II at Cognizant. She has excellent communication skills. She completed her B.Tech at SRM with a good academic background and holds an AWS Certified Solutions Architect certification. We discussed Node, Sys Design, Agile, C++, and K8s. She claims to be strong in Node but lacks hands-on in Sys Design. She is a fast learner, but needs more cloud exposure. She has no direct reports but drives sprint planning and is looking for better comp. She was last promoted 4 years ago. She prefers Bangalore and is not open to relocation. She expects 48 LPA and has a 60 days notice period. You can reach her at divya.joshi@yahoo.com or 7334455667. Her links are linkedin.com/in/divyajoshi and github.com/divyajoshi.
+
+Candidate: Karthik Natarajan
+
+Karthik Natarajan is a Staff Software Engineer at IBM. He has excellent communication skills. He holds a B.Tech from Manipal with a good academic background and no certifications. His skills are Python Prog, Sys Design, K8s, Node, and C++. He claims to be strong in Python Prog but lacks hands-on in Sys Design. His strength is problem solving, but he needs more cloud exposure. He mentors 2 juniors and is looking for a step up. He was last promoted 1 years ago. He prefers Hyd and is not open to relocation. His expected CTC is 34 LPA with a 90 days (negotiable to 60) notice period. His email is knatarajan@gmail.com and his phone is 9445566778. His links are linkedin.com/in/karthiknatarajan and github.com/karthiknatarajan.
+
+Candidate: Meera Menon
+
+Spoke with Meera Menon, a Lead Developer at Oracle. She is very articulate and clear. She has a B.Tech from NIT, a good academic background, and a Scrum Master certification. We discussed Python Prog, AWS, Node, Python, and Agile. She claims to be strong in Python Prog but lacks hands-on in AWS. Her strength is problem solving, though she is a bit theoretical. She mentors 2 juniors and is looking for a step up. She was last promoted 4 years ago. She prefers Bangalore and is not open to relocation. She expects 48 LPA and has a 90 days (negotiable to 60) notice period. Contact her via meera.menon@hotmail.com or 8556677889. View her profiles at linkedin.com/in/meeramenon and github.com/meeramenon.
+
+Candidate: Pradeep Kumar
+
+Pradeep Kumar is working as a Junior SDE at Cisco. He is very articulate and clear. He has a B.Tech from NIT, a good academic background, and no certifications. His skills include Java, React, Agile, AWS, and MongoDB. He claims to be strong in Java but lacks hands-on in React. He is a fast learner but struggles with legacy code. He mentors 2 juniors and is looking for better comp. He was last promoted 3 years ago. He prefers Remote and is open to relocation. His notice period is 15 days and his expected CTC is 32 LPA. Reach him at pradeep.k.dev@gmail.com or Missed/Not working. Links: linkedin.com/in/pradeepkumar and github.com/pradeepkumar.
+
+Candidate: Sunita Sharma
+
+Sunita Sharma is a Frontend Engineer at Googel. She is very articulate and clear. She has a B.Tech from a Local Engineering College, a good academic background, and an Azure Fundamentals certification. Her skills discussed are K8s, React, C++, Agile, and Python Prog. She claims to be strong in K8s but lacks hands-on in React. Her strength is System design, but she jumps around topics. She leads a team of 4 and is looking for a tech lead role. She was last promoted 1 years ago. Her preferred location is Noida and she is not open to relocation. She expects 51 LPA and has a 15 days notice period. Contact details: sunita.sharma@gmail.com and 9778899001. Her profiles are linkedin.com/in/sunitasharma and github.com/sunitasharma.
+
+Candidate: Yash Agarwal
+
+Yash Agarwal is currently a Backend Developer at MSFT. His communication was average comms, bit hesitant. He has a B.Tech from a Local Engineering College, a good academic background, and holds an Azure Fundamentals certification. We discussed AWS, Sys Design, C++, Docker, and Node. He claims to be strong in AWS but lacks hands-on in Sys Design. He is strong in System design, but struggles with legacy code. He has no direct reports but drives sprint planning and is looking for better comp. He was last promoted 3 years ago. He expects 44 LPA and has a 90 days (negotiable to 60) notice period. He prefers Pune and is open to relocation. His email is yash.agarwal@yahoo.com and his phone is 8889900112. His links are linkedin.com/in/yashagarwal and github.com/yashagarwal.
+
+Candidate: Kavya Pillai
+
+Kavya Pillai is a Full Stack Engineer at Amazon Dev Center. Her communication is average comms, bit hesitant. She has a B.Tech from VIT with a good academic background and holds an AWS Certified Solutions Architect certification. Her skills are MongoDB, React, Spring Boot, Python Prog, and Agile. She claims to be strong in MongoDB but lacks hands-on in React. She is a fast learner, but needs more cloud exposure. She is an individual contributor currently looking for a tech lead role. She was last promoted 4 years ago. She prefers Hyd and is not open to relocation. Her notice period is 60 days and expected CTC is 24 LPA. You can reach her at kavya.pillai@gmail.com or 7990011223. Her links are linkedin.com/in/kavyapillai and github.com/kavyapillai.
+
+Candidate: Manoj Bhat
+
+Spoke with Manoj Bhat, a Software Engineer at Zoho. His communication was average comms, bit hesitant. He has a B.Tech from BITS, a good academic background, and an Azure Fundamentals certification. We discussed Sys Design, Java, Docker, AWS, and Agile. He claims to be strong in Sys Design but lacks hands-on in Java. He is good at debugging but struggles with legacy code. He is an individual contributor currently looking for a tech lead role. He was last promoted 3 years ago. He expects 31 LPA and has a 30 days notice period. He prefers Hyd and is not open to relocation. Contact him at manoj.bhat@outlook.com or 9001122334. Links: linkedin.com/in/manojbhat and github.com/manojbhat.
+
+Candidate: Aishwarya Raman
+
+Aishwarya Raman is working as a Senior Software Engineer at Freshworks. Her communication is fair, needs some prompting to elaborate. She has a B.Tech from a Local Engineering College, a good academic background, and no certifications. Her skills discussed include Spring Boot, SQL, Agile, React, and AWS. She claims to be strong in Spring Boot but lacks hands-on in SQL. Her strength is System design, but she needs more cloud exposure. She mentors 2 juniors and is looking for a tech lead role. She was last promoted 2 years ago. She prefers Noida and is open to relocation. Her notice period is 30 days and expected CTC is 41 LPA. Reach her at aishwarya.r@gmail.com or +91 8112233445. Her profiles are linkedin.com/in/aishwaryaraman and github.com/aishwaryaraman.
+
+Candidate: Abhishek Singh
+
+Abhishek Singh is an SDE I at TCS. He is very articulate and clear. He has a B.Tech from VIT with a good academic background and holds a Scrum Master certification. His skills are Spring Boot, Sys Design, Docker, Agile, and C++. He claims to be strong in Spring Boot but lacks hands-on in Sys Design. He is a fast learner, though a bit theoretical. He is an individual contributor looking for better comp. He was last promoted 3 years ago. His expected CTC is 38 LPA and he has an Immediate notice period. He prefers Chennai and is open to relocation. His contact details are abhishek.singh@yahoo.co.in and 7223344556. His links are linkedin.com/in/abhisheksingh and github.com/abhisheksingh.
+
+Candidate: Shreya Das
+
+Shreya Das is currently an SDE II at Infosys. She is very articulate and clear. She has a B.Tech from Manipal, a good academic background, and no certifications. We discussed Docker, React, Python Prog, Python, and Spring Boot. She claims to be strong in Docker but lacks hands-on in React. She is a fast learner, but she jumps around topics. She is an individual contributor looking for better comp. She was last promoted 3 years ago. She prefers Chennai and is open to relocation. Her expected CTC is 20 LPA with a 15 days notice period. Her email is shreya.das@gmail.com and her phone is 9334455667. Her profiles are linkedin.com/in/shreyadas and github.com/shreyadas.
+
+Candidate: Vivek Nambiar
+
+Vivek Nambiar is an SDE III at Flipkart. His communication was average comms, bit hesitant. He has a B.Tech from IIT, a good academic background, and an AWS Certified Solutions Architect certification. His skills include Python, React, Node, SQL, and AWS. He claims to be strong in Python but lacks hands-on in React. He is a fast learner, though a bit theoretical. He leads a team of 4 and is looking for a tech lead role. He was last promoted 3 years ago. He prefers Remote and is open to relocation. He has a 30 days notice period and expects a CTC of 55 LPA. You can contact him at vivek.nambiar@hotmail.com or 8445566778. His links are linkedin.com/in/viveknambiar and github.com/viveknambiar.
+
+Candidate: Ritu Yadav
+
+Ritu Yadav is a Staff Software Engineer at Swiggy. Her communication was average comms, bit hesitant. She has a B.Tech from VIT with a good academic background and holds a CKA certification. We discussed MongoDB, React, Java, AWS, and K8s. She claims to be strong in MongoDB but lacks hands-on in React. She is a fast learner but struggles with legacy code. She mentors 2 juniors and is looking for a step up. She was last promoted 4 years ago. Her expected CTC is 31 LPA and she has a 30 days notice period. She prefers Hyd and is not open to relocation. Contact her via ritu.yadav@gmail.com or 7556677889. Her profiles are linkedin.com/in/rituyadav and github.com/rituyadav.
+
+Candidate: Akash Jain
+
+Spoke with Akash Jain, a Lead Developer at Zomato. His communication was average comms, bit hesitant. He has a B.Tech from IIT, a good academic background, and holds an AWS Certified Solutions Architect certification. His skills are MongoDB, Spring Boot, Python Prog, Docker, and Node. He claims to be strong in MongoDB but lacks hands-on in Spring Boot. He is a fast learner, but a bit theoretical. He leads a team of 4 and is looking for a tech lead role. He was last promoted 2 years ago. He expects 20 LPA and has a 15 days notice period. He prefers Remote and is open to relocation. His contact details are akash.jain@gmail.com and 9667788990. His links are linkedin.com/in/akashjain and github.com/akashjain.
+
+Candidate: Nidhi Kapoor
+
+Nidhi Kapoor is currently a Junior SDE at Wipro. Her communication is fair, needs some prompting to elaborate. She has a B.Tech from BITS, a good academic background, and holds a Scrum Master certification. We discussed React, MongoDB, SQL, Sys Design, and K8s. She claims to be strong in React but lacks hands-on in MongoDB. Her strength is System design, but she jumps around topics. She leads a team of 4 and is looking for better comp. She was last promoted 2 years ago. She prefers Chennai and is not open to relocation. Her notice period is 60 days and expected CTC is 43 LPA. Her email is nidhi.kapoor@yahoo.com and her phone is 8778899001. View her profiles at linkedin.com/in/nidhikapoor and github.com/nidhikapoor.
+
+Candidate: Sandeep Mishra
+
+Sandeep Mishra is a Frontend Engineer at HCLTech. His communication is fair, needs some prompting to elaborate. He holds a B.Tech from Manipal, a good academic background, and a CKA certification. His skills discussed include SQL, Python, React, Agile, and Node. He claims to be strong in SQL but lacks hands-on in Python. His strength is debugging, but he jumps around topics. He leads a team of 4 and is looking for better comp. He was last promoted 3 years ago. He prefers Bangalore and is open to relocation. His notice period is Immediate and his expected CTC is 34 LPA. Reach him at sandeep.mishra@outlook.com or 7889900112. His links are linkedin.com/in/sandeepmishra and github.com/sandeepmishra.
+
+Candidate: Anjali Saxena
+
+Anjali Saxena is a Backend Developer at Tech Mahindra. She is very articulate and clear. She has a B.Tech from IIT, a good academic background, and holds a Scrum Master certification. Her skills are Sys Design, Python, MongoDB, C++, and Node. She claims to be strong in Sys Design but lacks hands-on in Python. She is good at problem solving, though she is a bit theoretical. She leads a team of 4 and is looking for a step up. She was last promoted 3 years ago. Her preferred location is Noida and she is not open to relocation. She expects 15 LPA and has a 30 days notice period. Her email is anjali.saxena@gmail.com and her phone is 9990011223. Her profiles are linkedin.com/in/anjalisaxena and github.com/anjalisaxena.
+
+Candidate: Naveen Kumar
+
+Naveen Kumar is a Full Stack Engineer at Cognizant. He has excellent communication skills. He has a B.Tech from IIT, a good academic background, and a CKA certification. We discussed C++, React, Spring Boot, Python Prog, and Node. He claims to be strong in C++ but lacks hands-on in React. His strength is System design, but he jumps around topics. He mentors 2 juniors and is looking for a tech lead role. He was last promoted 1 years ago. He prefers Remote and is not open to relocation. He has an Immediate notice period and expects 16 LPA. Contact him at naveen.kumar@hotmail.com or 8001122334. His links are linkedin.com/in/naveenkumar and github.com/naveenkumar.
+
+Candidate: Swati Patil
+
+Swati Patil is currently a Software Engineer at IBM. She has excellent communication skills. She completed her B.Tech at a Local Engineering College with a good academic background and holds a CKA certification. Her skills are React, Sys Design, Docker, Spring Boot, and Node. She claims to be strong in React but lacks hands-on in Sys Design. She is a fast learner, but needs more cloud exposure. She is an individual contributor looking for a step up. She was last promoted 2 years ago. She expects 28 LPA and has an Immediate notice period. She prefers Pune and is open to relocation. Her contact details are swati.patil@gmail.com and 7112233445. Her profiles are linkedin.com/in/swatipatil and github.com/swatipatil.
+
+Candidate: Deepak Reddy
+
+Spoke with Deepak Reddy, a Senior Software Engineer at Oracle. His communication was average comms, bit hesitant. He has a B.Tech from IIT, a good academic background, and no certifications. We discussed AWS, MongoDB, SQL, C++, and Sys Design. He claims to be strong in AWS but lacks hands-on in MongoDB. His strength is debugging, though he is a bit theoretical. He has no direct reports but drives sprint planning and is looking for a step up. He was last promoted 4 years ago. He expects 51 LPA and has a 60 days notice period. He prefers Bangalore and is not open to relocation. Contact him via deepak.reddy@gmail.com or 9223344556. His links are linkedin.com/in/deepakreddy and github.com/deepakreddy.
+
+Candidate: Harini Srinivasan
+
+Harini Srinivasan is an SDE I at Cisco. Her communication is fair, needs some prompting to elaborate. She has a B.Tech from Manipal, a good academic background, and holds an AWS Certified Solutions Architect certification. Her skills are MongoDB, Python, Agile, Docker, and AWS. She claims to be strong in MongoDB but lacks hands-on in Python. She is a fast learner, though a bit theoretical. She has no direct reports but drives sprint planning and is looking for a tech lead role. She was last promoted 4 years ago. She prefers Chennai and is not open to relocation. She has a 90 days (negotiable to 60) notice period and expects 32 LPA. Her email is harini.s@yahoo.com and her phone is Missed/Not working. Her profiles are linkedin.com/in/harinisrinivasan and github.com/harinisrinivasan.
+
+Candidate: Suraj Shetty
+
+Suraj Shetty is an SDE II at Google India. His communication was average comms, bit hesitant. He holds a B.Tech from BITS, has a good academic background, and an AWS Certified Solutions Architect certification. We discussed Python Prog, MongoDB, K8s, Spring Boot, and C++. He claims to be strong in Python Prog but lacks hands-on in MongoDB. His strength is System design, though he is a bit theoretical. He is an individual contributor looking for better comp. He was last promoted 3 years ago. His expected CTC is 34 LPA and notice period is 15 days. He prefers Chennai and is open to relocation. His email is suraj.shetty@outlook.com and his phone is 7445566778. His links are linkedin.com/in/surajshetty and github.com/surajshetty.
+
+Candidate: Gayatri Venkat
+
+Gayatri Venkat is working as an SDE III at MSFT. Her communication was average comms, bit hesitant. She completed her B.Tech at VIT, has a good academic background, and holds a CKA certification. Her skills discussed are K8s, MongoDB, React, Python Prog, and Agile. She claims to be strong in K8s but lacks hands-on in MongoDB. She is strong in System design, but she jumps around topics. She is an individual contributor looking for better comp. She was last promoted 2 years ago. She has a 90 days (negotiable to 60) notice period and expects 51 LPA. Her preferred location is Remote and she is open to relocation. You can reach her at gayatri.v@gmail.com or 9556677889. Her profiles are linkedin.com/in/gayatrivenkat and github.com/gayatrivenkat.
+
+Candidate: Ravi Teja
+
+Ravi Teja is a Staff Software Engineer at Amazon Dev Center. His communication is fair, needs some prompting to elaborate. He has a B.Tech from NIT with a good academic background and holds an AWS Certified Solutions Architect certification. We discussed K8s, MongoDB, Sys Design, Docker, and Java. He claims to be strong in K8s but lacks hands-on in MongoDB. He is a fast learner, though a bit theoretical. He is an individual contributor looking for a tech lead role. He was last promoted 2 years ago. He prefers Bangalore and is not open to relocation. He expects 49 LPA with a 90 days (negotiable to 60) notice period. His email is ravi.teja@gmail.com and phone is 8667788990. Links: linkedin.com/in/raviteja and github.com/raviteja.
+
+Candidate: Smriti Pandey
+
+Smriti Pandey is currently a Lead Developer at Zoho. Her communication is fair, needs some prompting to elaborate. She has a B.Tech from a Local Engineering College, a good academic background, and an AWS Certified Solutions Architect certification. Her skills include React, SQL, Node, AWS, and Java. She claims to be strong in React but lacks hands-on in SQL. Her strength is problem solving, but she struggles with legacy code. She has no direct reports but drives sprint planning and is looking for better comp. She was last promoted 1 years ago. She expects 43 LPA and has a 30 days notice period. She prefers Remote and is not open to relocation. Her contact details are smriti.pandey@hotmail.com and +91 7778899001. View her profiles at linkedin.com/in/smritipandey and github.com/smritipandey.
+
+Candidate: Pratik Deshmukh
+
+Pratik Deshmukh is working as a Junior SDE at Freshworks. His communication was average comms, bit hesitant. He holds a B.Tech from a Local Engineering College, has a good academic background, and an Azure Fundamentals certification. We discussed SQL, Python Prog, Agile, React, and Docker. He claims to be strong in SQL but lacks hands-on in Python Prog. His strength is problem solving, though he is a bit theoretical. He mentors 2 juniors and is looking for a step up. He was last promoted 1 years ago. He prefers Hyd and is not open to relocation. His expected CTC is 57 LPA with a 90 days (negotiable to 60) notice period. Reach him at pratik.d@gmail.com or +91 9889900112. His links are linkedin.com/in/pratikdeshmukh and github.com/pratikdeshmukh.
+
+Candidate: Lakshmi Narayanan
+
+Lakshmi Narayanan is currently a Frontend Engineer at TCS. His communication is fair, needs some prompting to elaborate. He has a B.Tech from IIT with a good academic background and holds an Azure Fundamentals certification. His skills are AWS, Python, Java, K8s, and Agile. He claims to be strong in AWS but lacks hands-on in Python. His strength is debugging, but he jumps around topics. He leads a team of 4 and is looking for better comp. He was last promoted 1 years ago. He prefers Pune and is open to relocation. He expects 50 LPA and has a 90 days (negotiable to 60) notice period. His contact details are lakshmi.n@yahoo.co.in and +91 8990011223. His links are linkedin.com/in/lakshminarayanan and github.com/lakshminarayanan.
+
+Candidate: Ashwin Gopal
+
+Spoke with Ashwin Gopal, a Backend Developer at Infosys. His communication was average comms, bit hesitant. He has a B.Tech from BITS, a good academic background, and no certifications. We discussed Python, Docker, K8s, Sys Design, and MongoDB. He claims to be strong in Python but lacks hands-on in Docker. His strength is debugging, but he struggles with legacy code. He is an individual contributor looking for a tech lead role. He was last promoted 3 years ago. His expected CTC is 50 LPA and his notice period is Immediate. He prefers Gurgaon and is not open to relocation. His email is ashwin.g@gmail.com and his phone is 7001122334. His profiles are linkedin.com/in/ashwingopal and github.com/ashwingopal.
+
+Candidate: Radhika Menon
+
+Radhika Menon is a Full Stack Engineer at Flipkart. She is very articulate and clear. She has a B.Tech from IIT, a good academic background, and no certifications. Her skills discussed are AWS, Docker, Java, Sys Design, and Python. She claims to be strong in AWS but lacks hands-on in Docker. She is a fast learner, though a bit theoretical. She mentors 2 juniors and is looking for a step up. She was last promoted 3 years ago. She expects 33 LPA and has a 60 days notice period. She prefers Hyd and is not open to relocation. You can reach her at radhika.m@outlook.com or 9113344556. Her links are linkedin.com/in/radhikamenon and github.com/radhikamenon.
+
+Candidate: Vishal Thakur
+
+Vishal Thakur is working as a Software Engineer at Swiggy. His communication is fair, needs some prompting to elaborate. He completed his B.Tech at Manipal, has a good academic background, and holds an Azure Fundamentals certification. His skills are Docker, Agile, C++, MongoDB, and Java. He claims to be strong in Docker but lacks hands-on in Agile. His strength is problem solving, though he is a bit theoretical. He mentors 2 juniors and is looking for better comp. He was last promoted 3 years ago. His expected CTC is 31 LPA and notice period is 60 days. He prefers Chennai and is open to relocation. His email is vishal.t@gmail.com and phone is 8224455667. His profiles are linkedin.com/in/vishalthakur and github.com/vishalthakur.
+
+Candidate: Ankita Deshpande
+
+Ankita Deshpande is a Senior Software Engineer at Zomato. She has excellent communication skills. She has a B.Tech from a Local Engineering College with a good academic background and holds an AWS Certified Solutions Architect certification. We discussed K8s, React, AWS, Agile, and Sys Design. She claims to be strong in K8s but lacks hands-on in React. She is a fast learner, but needs more cloud exposure. She mentors 2 juniors and is looking for a tech lead role. She was last promoted 3 years ago. She prefers Noida and is open to relocation. Her expected CTC is 37 LPA with a 60 days notice period. Her contact details are ankita.d@gmail.com and 7335566778. Her links are linkedin.com/in/ankitadeshpande and github.com/ankitadeshpande.
+
+Candidate: Sameer Kulkarni
+
+Sameer Kulkarni is an SDE I at Wipro. He is very articulate and clear. He has a B.Tech from IIT, a good academic background, and holds a Scrum Master certification. His skills are Agile, AWS, React, K8s, and Node. He claims to be strong in Agile but lacks hands-on in AWS. He is a fast learner, though a bit theoretical. He mentors 2 juniors and is looking for a step up. He was last promoted 4 years ago. He prefers Bangalore and is not open to relocation. He expects 39 LPA and has a 15 days notice period. You can contact him at sameer.kulkarni@hotmail.com or Missed/Not working. His links are linkedin.com/in/sameerkulkarni and github.com/sameerkulkarni.
+
+Candidate: Megha Soni
+
+Megha Soni is currently an SDE II at HCLTech. Her communication is fair, needs some prompting to elaborate. She holds a B.Tech from NIT with a good academic background and an Azure Fundamentals certification. We discussed Agile, Node, MongoDB, Docker, and Java. She claims to be strong in Agile but lacks hands-on in Node. Her strength is problem solving, but she needs more cloud exposure. She mentors 2 juniors and is looking for a tech lead role. She was last promoted 2 years ago. She expects 53 LPA and has a 15 days notice period. She prefers Gurgaon and is not open to relocation. Contact her via megha.soni@yahoo.com or 8557788990. Her profiles are linkedin.com/in/meghasoni and github.com/meghasoni.
+
+Candidate: Tarun Chawla
+
+Tarun Chawla is an SDE III at Tech Mahindra. His communication was average comms, bit hesitant. He has a B.Tech from IIT, a good academic background, and an Azure Fundamentals certification. His skills include React, K8s, Spring Boot, Python, and Python Prog. He claims to be strong in React but lacks hands-on in K8s. His strength is problem solving, but he needs more cloud exposure. He is an individual contributor looking for better comp. He was last promoted 3 years ago. His expected CTC is 28 LPA and notice period is 90 days (negotiable to 60). He prefers Gurgaon and is not open to relocation. His email is tarun.chawla@gmail.com and his phone is +91 7668899001. His links are linkedin.com/in/tarunchawla and github.com/tarunchawla.
+
+Candidate: Sonal Rane
+
+Sonal Rane is a Staff Software Engineer at Cognizant. Her communication was average comms, bit hesitant. She has a B.Tech from BITS, a good academic background, and a Scrum Master certification. Her skills discussed are Python, K8s, React, Sys Design, and Docker. She claims to be strong in Python but lacks hands-on in K8s. Her strength is System design, but she struggles with legacy code. She mentors 2 juniors and is looking for a step up. She was last promoted 4 years ago. She prefers Chennai and is open to relocation. Her expected CTC is 21 LPA with a 60 days notice period. Reach her at sonal.rane@gmail.com or Missed/Not working. Her profiles are linkedin.com/in/sonalrane and github.com/sonalrane.
+
+Candidate: Karan Malhotra
+
+Karan Malhotra is working as a Lead Developer at IBM. His communication is fair, needs some prompting to elaborate. He completed his B.Tech at Manipal with a good academic background and holds a Scrum Master certification. We discussed K8s, React, Java, SQL, and Node. He claims to be strong in K8s but lacks hands-on in React. His strength is System design, but he jumps around topics. He is an individual contributor looking for a tech lead role. He was last promoted 3 years ago. He expects 54 LPA and has a 90 days (negotiable to 60) notice period. He prefers Bangalore and is open to relocation. His contact details are karan.m@outlook.com and 8880011223. His links are linkedin.com/in/karanmalhotra and github.com/karanmalhotra.

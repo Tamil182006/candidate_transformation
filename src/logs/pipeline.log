@@ -1,0 +1,79 @@
+2026-06-29 22:44:09,037 | WARNING | CSV file not found: ../input/recruiter.csv
+2026-06-29 22:44:56,021 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-29 22:44:56,044 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 11:37:42,836 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 11:37:42,879 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 13:10:23,043 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 13:10:23,062 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 14:03:16,765 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 14:03:16,767 | INFO | Found 50 candidate blocks.
+2026-06-30 14:03:16,767 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 14:04:19,962 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 14:04:19,965 | INFO | Found 50 candidate blocks.
+2026-06-30 14:04:19,966 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 14:08:47,419 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 14:08:47,420 | INFO | Found 50 candidate blocks.
+2026-06-30 14:08:47,420 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 14:16:03,624 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 14:16:03,625 | INFO | Found 50 candidate blocks.
+2026-06-30 14:16:03,640 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 14:29:40,297 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 14:29:40,303 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 14:29:40,320 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 14:29:40,320 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 14:29:40,323 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 14:29:40,323 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 14:29:40,324 | INFO | Found 50 candidate blocks.
+2026-06-30 14:29:40,335 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 14:29:40,348 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 14:29:49,616 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 14:29:49,622 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 14:29:49,636 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 14:29:49,637 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 14:29:49,641 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 14:29:49,641 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 14:29:49,641 | INFO | Found 50 candidate blocks.
+2026-06-30 14:29:49,653 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 14:29:49,665 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 15:08:38,388 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 15:08:38,398 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 15:08:38,411 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 15:08:38,412 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 15:08:38,417 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 15:08:38,418 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 15:08:38,418 | INFO | Found 50 candidate blocks.
+2026-06-30 15:08:38,431 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 15:13:46,393 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 15:13:46,394 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 15:13:46,401 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 15:13:46,414 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 15:13:46,415 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 15:13:46,418 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 15:13:46,418 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 15:13:46,419 | INFO | Found 50 candidate blocks.
+2026-06-30 15:13:46,439 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 15:13:46,461 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 15:13:46,461 | ERROR | Failed loading config: Expecting value: line 1 column 1 (char 0)
+2026-06-30 15:13:54,098 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 15:13:54,098 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 15:13:54,104 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 15:13:54,116 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 15:13:54,117 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 15:13:54,120 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 15:13:54,120 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 15:13:54,120 | INFO | Found 50 candidate blocks.
+2026-06-30 15:13:54,131 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 15:13:54,146 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 15:13:54,172 | INFO | Successfully wrote 50 profile(s) to ../output/default_output.json
+2026-06-30 15:19:58,359 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 15:19:58,359 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 15:19:58,365 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 15:19:58,379 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 15:19:58,380 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 15:19:58,383 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 15:19:58,383 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 15:19:58,384 | INFO | Found 50 candidate blocks.
+2026-06-30 15:19:58,393 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 15:19:58,407 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 15:19:58,424 | INFO | Loaded projection config: ../config/custom.json
+2026-06-30 15:19:58,473 | INFO | Successfully wrote 50 profile(s) to ../output/custom_output.json
