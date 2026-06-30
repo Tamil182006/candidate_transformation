@@ -146,3 +146,50 @@
 2026-06-30 21:05:06,676 | INFO | Parsed 50 recruiter note(s).
 2026-06-30 21:05:06,704 | INFO | Successfully generated 50 canonical profiles.
 2026-06-30 21:05:06,749 | INFO | Successfully wrote 50 profile(s) to ../output/default_output.json
+2026-06-30 22:52:13,156 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 22:52:13,221 | INFO | Loaded CSV file: C:\Users\TAMILV~1\AppData\Local\Temp\tmp0ise38fw\recruiter.csv
+2026-06-30 22:52:13,235 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 22:52:13,259 | INFO | Loaded ATS JSON: C:\Users\TAMILV~1\AppData\Local\Temp\tmp0ise38fw\ats.json
+2026-06-30 22:52:13,263 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 22:52:13,279 | INFO | Loaded recruiter notes: C:\Users\TAMILV~1\AppData\Local\Temp\tmp0ise38fw\notes.txt
+2026-06-30 22:52:13,279 | INFO | Found 50 candidate blocks.
+2026-06-30 22:52:13,290 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 22:52:13,312 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 22:52:37,692 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 22:52:37,696 | INFO | Loaded CSV file: C:\Users\TAMILV~1\AppData\Local\Temp\tmprv0clteg\recruiter.csv
+2026-06-30 22:52:37,710 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 22:52:37,740 | INFO | Loaded ATS JSON: C:\Users\TAMILV~1\AppData\Local\Temp\tmprv0clteg\ats.json
+2026-06-30 22:52:37,743 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 22:52:37,759 | INFO | Loaded recruiter notes: C:\Users\TAMILV~1\AppData\Local\Temp\tmprv0clteg\notes.txt
+2026-06-30 22:52:37,760 | INFO | Found 50 candidate blocks.
+2026-06-30 22:52:37,771 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 22:52:37,790 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 22:52:37,792 | INFO | Loaded projection config: C:\Users\TAMILV~1\AppData\Local\Temp\tmprv0clteg\config.json
+2026-06-30 23:42:46,640 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 23:42:46,659 | INFO | Loaded CSV file: C:\Users\TAMILV~1\AppData\Local\Temp\tmp3lr_868l\recruiter.csv
+2026-06-30 23:42:46,707 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 23:42:46,746 | INFO | Loaded ATS JSON: C:\Users\TAMILV~1\AppData\Local\Temp\tmp3lr_868l\ats.json
+2026-06-30 23:42:46,758 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 23:42:46,780 | INFO | Loaded recruiter notes: C:\Users\TAMILV~1\AppData\Local\Temp\tmp3lr_868l\notes.txt
+2026-06-30 23:42:46,783 | INFO | Found 50 candidate blocks.
+2026-06-30 23:42:46,812 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 23:42:46,859 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 23:45:57,025 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 23:45:57,038 | INFO | Loaded CSV file: C:\Users\TAMILV~1\AppData\Local\Temp\tmphbg83thj\recruiter.csv
+2026-06-30 23:45:57,092 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 23:45:57,149 | INFO | Loaded ATS JSON: C:\Users\TAMILV~1\AppData\Local\Temp\tmphbg83thj\ats.json
+2026-06-30 23:45:57,176 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 23:45:57,208 | INFO | Loaded recruiter notes: C:\Users\TAMILV~1\AppData\Local\Temp\tmphbg83thj\notes.txt
+2026-06-30 23:45:57,210 | INFO | Found 50 candidate blocks.
+2026-06-30 23:45:57,242 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 23:45:57,290 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 23:45:57,293 | INFO | Loaded projection config: C:\Users\TAMILV~1\AppData\Local\Temp\tmphbg83thj\config.json
+2026-06-30 23:46:33,021 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 23:46:33,031 | INFO | Loaded CSV file: C:\Users\TAMILV~1\AppData\Local\Temp\tmp1so83jkq\recruiter.csv
+2026-06-30 23:46:33,066 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 23:46:33,114 | INFO | Loaded ATS JSON: C:\Users\TAMILV~1\AppData\Local\Temp\tmp1so83jkq\ats.json
+2026-06-30 23:46:33,128 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 23:46:33,153 | INFO | Loaded recruiter notes: C:\Users\TAMILV~1\AppData\Local\Temp\tmp1so83jkq\notes.txt
+2026-06-30 23:46:33,155 | INFO | Found 50 candidate blocks.
+2026-06-30 23:46:33,184 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 23:46:33,228 | INFO | Successfully generated 50 canonical profiles.
