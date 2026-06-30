@@ -8,6 +8,7 @@ from normalization.names import normalize_name
 from normalization.phones import normalize_phone
 
 from merge.provenance import add_provenance
+from utils.error_handler import ErrorCollector
 
 from utils.constants import SOURCE_CONFIDENCE
 from utils.logger import logger
@@ -21,6 +22,7 @@ class CSVParser:
 
     def __init__(self, file_path):
         self.file_path = file_path
+        self.error_handler = ErrorCollector()
 
     def load_file(self):
         """
@@ -44,7 +46,14 @@ class CSVParser:
 
         except Exception as e:
 
-            logger.error(f"Error loading CSV: {e}")
+            logger.error(...)
+
+            self.error_handler.add_error(
+                source="csv",
+                message="Failed parsing record",
+                candidate=index,
+                exception=e
+            )
 
         return None
 

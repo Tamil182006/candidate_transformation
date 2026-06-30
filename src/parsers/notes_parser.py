@@ -14,9 +14,11 @@ from normalization.common import (
 )
 
 from merge.provenance import add_provenance
+from normalization.skills import normalize_skill
 
 from utils.constants import SOURCE_CONFIDENCE
 from utils.logger import logger
+from utils.error_handler import ErrorCollector
 
 
 class NotesParser:
@@ -24,6 +26,7 @@ class NotesParser:
     def __init__(self, file_path):
 
         self.file_path = file_path
+        self.error_handler = ErrorCollector()
 
     # ---------------------------------------------------------
     # File Handling
@@ -47,7 +50,14 @@ class NotesParser:
 
         except Exception as e:
 
-            logger.error(f"Error reading recruiter notes: {e}")
+            logger.error(...)
+
+            self.error_handler.add_error(
+                source="csv",
+                message="Failed parsing record",
+                candidate=index,
+                exception=e
+            )   
 
         return ""
 
@@ -156,6 +166,9 @@ class NotesParser:
 
                 title = match.group(1).strip()
                 company = match.group(2).strip()
+                
+                company = company.rstrip(".,")
+                title = title.rstrip(".,")
 
                 exp = Experience(
                     company=company,
@@ -195,7 +208,7 @@ class NotesParser:
     def extract_skills(self, text, record):
 
         match = re.search(
-            r"(?:discussed|experience in|worked with|strong in)\s+(.+?)(?:\.|\n)",
+            r"We discussed\s+(.+?)\.",
             text,
             re.IGNORECASE
         )
@@ -203,11 +216,31 @@ class NotesParser:
         if not match:
             return
 
+        skill_text = match.group(1)
+
+        skill_text = re.sub(
+            r"^(his|her|their)\s+skills?\s+in\s+",
+            "",
+            skill_text,
+            flags=re.IGNORECASE
+        )
+
+        skill_text = skill_text.replace(" and ", ",")
+
         skills = []
 
-        for skill in match.group(1).split(","):
+        for skill in skill_text.split(","):
 
             skill = skill.strip()
+
+            skill = re.sub(
+                r"^and\s+",
+                "",
+                skill,
+                flags=re.IGNORECASE
+            )
+
+            skill = normalize_skill(skill)
 
             if skill:
                 skills.append(skill)
@@ -233,7 +266,7 @@ class NotesParser:
     def extract_education(self, text, record):
 
         match = re.search(
-            r"completed.*?(B\.Tech|M\.Tech|B\.E|M\.S|BSc|MSc).*?at\s+([A-Za-z\s]+)",
+            r"completed\s+(?:his|her)?\s*(B\.Tech|M\.Tech|B\.E|M\.S|BSc|MSc)\s+at\s+(.+?)(?:\.|,)",
             text,
             re.IGNORECASE
         )
@@ -242,7 +275,15 @@ class NotesParser:
             return
 
         degree = match.group(1).strip()
+
         institution = match.group(2).strip()
+
+        institution = re.split(
+            r"\s+with\s+|\s+and\s+",
+            institution,
+            maxsplit=1,
+            flags=re.IGNORECASE
+        )[0].strip()
 
         education = Education(
             institution=institution,
@@ -277,7 +318,9 @@ class NotesParser:
 
         if linkedin:
 
-            url = normalize_url(linkedin.group(1))
+            url = normalize_url(
+                linkedin.group(1).rstrip(".,;:")
+            )
 
             record.links.linkedin = url
 
@@ -297,7 +340,9 @@ class NotesParser:
 
         if github:
 
-            url = normalize_url(github.group(1))
+            url = normalize_url(
+                github.group(1).rstrip(".,;:")
+            )
 
             record.links.github = url
 
@@ -312,7 +357,7 @@ class NotesParser:
     def extract_location(self, text, record):
 
         match = re.search(
-            r"prefers\s+([A-Za-z\s]+)",
+            r"prefers\s+(.+?)(?:\s+and|\.)",
             text,
             re.IGNORECASE
         )
@@ -321,6 +366,20 @@ class NotesParser:
             return
 
         city = match.group(1).strip()
+
+        city = re.sub(
+            r"^(a role in|role in|located in)\s+",
+            "",
+            city,
+            flags=re.IGNORECASE
+        )
+
+        city = re.split(
+            r"\s+and\s+",
+            city,
+            maxsplit=1,
+            flags=re.IGNORECASE
+        )[0].strip()
 
         record.location.city = city
 

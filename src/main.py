@@ -49,9 +49,9 @@ def main():
         "Starting Candidate Transformation Pipeline..."
     )
 
-    # ---------------------------------------------
+    # -------------------------------------------------
     # Build Canonical Profiles
-    # ---------------------------------------------
+    # -------------------------------------------------
 
     pipeline = CandidatePipeline(
         args.csv,
@@ -61,9 +61,9 @@ def main():
 
     canonical_profiles = pipeline.run()
 
-    # ---------------------------------------------
+    # -------------------------------------------------
     # Projection Layer
-    # ---------------------------------------------
+    # -------------------------------------------------
 
     projector = Projector(
         args.config
@@ -77,9 +77,12 @@ def main():
             projector.project(profile)
         )
 
-    # ---------------------------------------------
-    # Save Output
-    # ---------------------------------------------
+    # -------------------------------------------------
+    # DEBUG MODE
+    # Save only first 4 profiles
+    # -------------------------------------------------
+
+    debug_profiles = projected_profiles
 
     with open(
         args.output,
@@ -88,21 +91,35 @@ def main():
     ) as file:
 
         json.dump(
-            projected_profiles,
+            debug_profiles,
             file,
             indent=4,
             ensure_ascii=False
         )
 
     logger.info(
-        f"Successfully wrote {len(projected_profiles)} profile(s) to {args.output}"
+        f"Successfully wrote {len(debug_profiles)} profile(s) to {args.output}"
     )
+
+    # -------------------------------------------------
+    # Print first 4 profiles
+    # -------------------------------------------------
+
+    print("\n" + "=" * 80)
+    print("FIRST 4 OUTPUT PROFILES")
+    print("=" * 80)
+
+    for index, profile in enumerate(debug_profiles, start=1):
+
+        print(f"\nPROFILE {index}")
+        print("-" * 80)
+        print(json.dumps(profile, indent=4, ensure_ascii=False))
 
     print("\n" + "=" * 80)
     print("TRANSFORMATION COMPLETE")
     print("=" * 80)
     print(f"Canonical Profiles : {len(canonical_profiles)}")
-    print(f"Output Profiles    : {len(projected_profiles)}")
+    print(f"Profiles Saved     : {len(debug_profiles)}")
     print(f"Saved To           : {args.output}")
     print("=" * 80)
 

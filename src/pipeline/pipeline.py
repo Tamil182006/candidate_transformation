@@ -1,7 +1,7 @@
 from parsers.csv_parser import CSVParser
 from parsers.ats_parser import ATSParser
 from parsers.notes_parser import NotesParser
-
+from utils.error_handler import ErrorCollector
 from merge.resolver import Resolver
 
 from utils.logger import logger
@@ -23,7 +23,7 @@ class CandidatePipeline:
         self.csv_path = csv_path
         self.ats_path = ats_path
         self.notes_path = notes_path
-
+        self.error_handler = ErrorCollector()
         self.resolver = Resolver()
 
     # -----------------------------------------------------

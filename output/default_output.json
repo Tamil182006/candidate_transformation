@@ -1,6 +1,6 @@
 [
     {
-        "candidate_id": "6f8246fb-5989-4651-be95-31355569373c",
+        "candidate_id": "a69e5c5a-1bcd-4951-b25f-cb9ee1811371",
         "full_name": "Amit Patel",
         "emails": [
             "amit.patel@gmail.com"
@@ -60,7 +60,7 @@
                 ]
             },
             {
-                "name": "his skills in Sys Design",
+                "name": "Sys Design",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -74,7 +74,7 @@
                 ]
             },
             {
-                "name": "and Docker",
+                "name": "Docker",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -88,18 +88,11 @@
                 "start": null,
                 "end": null,
                 "summary": null
-            },
-            {
-                "company": "Google LLC",
-                "title": "SW Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
             }
         ],
         "education": [
             {
-                "institution": "Manipal and has a good academic background",
+                "institution": "Manipal",
                 "degree": "B.Tech",
                 "field": null,
                 "end_year": null
@@ -283,7 +276,7 @@
             },
             {
                 "field": "skills",
-                "value": "his skills in Sys Design",
+                "value": "Sys Design",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -311,7 +304,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Docker",
+                "value": "Docker",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -325,7 +318,7 @@
             },
             {
                 "field": "education.institution",
-                "value": "Manipal and has a good academic background",
+                "value": "Manipal",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -339,24 +332,35 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/amitpatel.",
+                "value": "github.com/amitpatel",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "a role in Noida and is open to relocation",
+                "value": "Noida",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.77
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85,
+            "education": 0.6
+        },
+        "overall_confidence": 0.87
     },
     {
-        "candidate_id": "e267dc9d-06a5-458f-a71c-1cb3578ade53",
+        "candidate_id": "b721938f-de5f-4f53-9c73-48221b5fb622",
         "full_name": "Sneha Iyer",
         "emails": [
             "sneha.iyer89@outlook.com"
@@ -389,16 +393,14 @@
                 "name": "Node.js",
                 "confidence": 0.85,
                 "sources": [
-                    "ats",
-                    "notes"
+                    "ats"
                 ]
             },
             {
                 "name": "Java",
                 "confidence": 0.85,
                 "sources": [
-                    "ats",
-                    "notes"
+                    "ats"
                 ]
             },
             {
@@ -414,46 +416,11 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "Python Prog",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Agile",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "and SQL",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Microsoft",
-                "title": "Senior Software Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "Microsoft India Pvt. Ltd.",
-                "title": "Sr. SW Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "MSFT",
                 "title": "Senior Software Engineer",
                 "start": null,
                 "end": null,
@@ -659,41 +626,6 @@
                 "confidence": 0.6
             },
             {
-                "field": "skills",
-                "value": "Python Prog",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Java",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Node.js",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Agile",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "and SQL",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/snehaiyer",
                 "source": "notes",
@@ -702,17 +634,27 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/snehaiyer.",
+                "value": "github.com/snehaiyer",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.77
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.9
     },
     {
-        "candidate_id": "14956877-24b7-44a2-be49-5f3b53ff6a79",
+        "candidate_id": "ac4d6a43-e64c-409b-8f3d-3dc3c927e73f",
         "full_name": "Arjun Nair",
         "emails": [
             "anair.dev@yahoo.com"
@@ -752,7 +694,8 @@
                 "name": "Spring Boot",
                 "confidence": 0.85,
                 "sources": [
-                    "ats"
+                    "ats",
+                    "notes"
                 ]
             },
             {
@@ -796,26 +739,19 @@
                 "sources": [
                     "notes"
                 ]
-            },
-            {
-                "name": "and Spring Boot",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Amazon",
-                "title": "SDE II",
+                "title": "Software Engineer II",
                 "start": null,
                 "end": null,
                 "summary": null
             },
             {
                 "company": "Amazon Inc.",
-                "title": "SDE II",
+                "title": "Software Engineer II",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -1028,7 +964,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Spring Boot",
+                "value": "Spring Boot",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -1042,24 +978,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/arjunnair.",
+                "value": "github.com/arjunnair",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Pune and is open to relocation",
+                "value": "Pune",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "e611e9dc-23b0-4e69-ba82-3f4337af8b48",
+        "candidate_id": "5d71f914-fdbd-4912-99d3-e99cc66119b6",
         "full_name": "Arjun Nair",
         "emails": [
             "anair.dev@yahoo.com"
@@ -1115,19 +1061,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "React but lacks hands-on in Java",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
-                "company": "Amazon Web Services",
-                "title": "SDE II",
+                "company": "Amazon",
+                "title": "Software Engineer II",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -1311,13 +1250,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "React but lacks hands-on in Java",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/arjunnair",
                 "source": "notes",
@@ -1326,24 +1258,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/arjunnair.",
+                "value": "github.com/arjunnair",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Noida and is open to relocation",
+                "value": "Noida",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "72fcdc83-ae9c-4cd1-b135-f23515145102",
+        "candidate_id": "98890628-8144-4db0-a183-25f82917d7ed",
         "full_name": "Priya Singh",
         "emails": [
             "priya.s.dev@gmail.com"
@@ -1423,7 +1365,7 @@
                 ]
             },
             {
-                "name": "and Python Prog",
+                "name": "Python Prog",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -1646,7 +1588,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Python Prog",
+                "value": "Python Prog",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -1660,24 +1602,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/priyasingh.",
+                "value": "github.com/priyasingh",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Hyd and is not open to relocation",
+                "value": "Hyd",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "e372dd39-18d4-4ab4-8110-c9945508df8b",
+        "candidate_id": "01322e57-5bc9-4680-a06a-f02ef7f9381f",
         "full_name": "Rahul Verma",
         "emails": [
             "rahul.v@gmail.com"
@@ -1731,26 +1683,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "opportunities with Rahul Verma",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "a Backend Developer at Freshworks",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Freshworks",
-                "title": "Backend Developer",
+                "title": "Backend Engineer",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -1758,7 +1696,7 @@
         ],
         "education": [
             {
-                "institution": "a Local Engineering College and has a good academic background",
+                "institution": "a Local Engineering College",
                 "degree": "B.Tech",
                 "field": null,
                 "end_year": null
@@ -1920,20 +1858,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "opportunities with Rahul Verma",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "a Backend Developer at Freshworks",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "education.degree",
                 "value": "B.Tech",
                 "source": "notes",
@@ -1942,7 +1866,7 @@
             },
             {
                 "field": "education.institution",
-                "value": "a Local Engineering College and has a good academic background",
+                "value": "a Local Engineering College",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -1956,24 +1880,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/rahulverma.",
+                "value": "github.com/rahulverma",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Noida and is not open to relocation",
+                "value": "Noida",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.79
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85,
+            "education": 0.6
+        },
+        "overall_confidence": 0.9
     },
     {
-        "candidate_id": "911a9244-e85e-4d0f-a3b5-2d12fd2c28dc",
+        "candidate_id": "447bf3d5-28a4-48c5-b3a8-2499d809731a",
         "full_name": "Sanjay Kumar Sharma",
         "emails": [
             "sanjay.ks@hotmail.com"
@@ -2013,8 +1947,7 @@
                 "name": "SQL",
                 "confidence": 0.85,
                 "sources": [
-                    "ats",
-                    "notes"
+                    "ats"
                 ]
             },
             {
@@ -2029,34 +1962,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "include Java",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Spring Boot",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Python",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "and C++",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -2247,41 +2152,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "include Java",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Spring Boot",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "SQL",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Python",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "and C++",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/sanjaykumarsharma",
                 "source": "notes",
@@ -2290,24 +2160,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/sanjaykumarsharma.",
+                "value": "github.com/sanjaykumarsharma",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Chennai and is not open to relocation",
+                "value": "Chennai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "199e3456-bb15-4bff-8279-bfbda30cfc1f",
+        "candidate_id": "77fcca0a-982d-4511-8b10-f983320a502d",
         "full_name": "Neha Gupta",
         "emails": [
             "neha.g.code@gmail.com"
@@ -2385,7 +2265,7 @@
                 ]
             },
             {
-                "name": "and Node",
+                "name": "Node.js",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -2587,7 +2467,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Node",
+                "value": "Node.js",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -2601,24 +2481,33 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/nehagupta.",
+                "value": "github.com/nehagupta",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Pune and is open to relocation",
+                "value": "Pune",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "03ed133c-0d6c-4f41-8ca2-9a7afa3cb0f8",
+        "candidate_id": "e93554f3-bd15-47a6-b3a5-4527c723ac38",
         "full_name": "Vikram Desai",
         "emails": [
             "vikram.desai@gmail.com"
@@ -2704,7 +2593,7 @@
                 ]
             },
             {
-                "name": "and Java",
+                "name": "Java",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -2729,7 +2618,7 @@
         ],
         "education": [
             {
-                "institution": "VIT with a good academic background and has no certifications",
+                "institution": "VIT",
                 "degree": "B.Tech",
                 "field": null,
                 "end_year": null
@@ -2962,7 +2851,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Java",
+                "value": "Java",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -2976,7 +2865,7 @@
             },
             {
                 "field": "education.institution",
-                "value": "VIT with a good academic background and has no certifications",
+                "value": "VIT",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -2990,24 +2879,35 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/vikramdesai.",
+                "value": "github.com/vikramdesai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Gurgaon and is open to relocation",
+                "value": "Gurgaon",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.76
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85,
+            "education": 0.6
+        },
+        "overall_confidence": 0.86
     },
     {
-        "candidate_id": "bf84122c-7696-4ecf-9968-56062a12a945",
+        "candidate_id": "a1c8ec18-0b21-4ef6-ba77-0af7e417b187",
         "full_name": "Ananya Krishnan",
         "emails": [
             "ananya.k@yahoo.co.in"
@@ -3087,7 +2987,7 @@
                 ]
             },
             {
-                "name": "and Python",
+                "name": "Python",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -3097,7 +2997,7 @@
         "experience": [
             {
                 "company": "Swiggy",
-                "title": "SDE III",
+                "title": "Software Engineer III",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -3310,7 +3210,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Python",
+                "value": "Python",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -3324,24 +3224,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/ananyakrishnan.",
+                "value": "github.com/ananyakrishnan",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Gurgaon and is open to relocation",
+                "value": "Gurgaon",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "f5ab05e2-2983-4679-a8a2-b6b8eb039942",
+        "candidate_id": "328e31d4-c244-4eef-8adb-ddd29642a5d7",
         "full_name": "Rohan Mehta",
         "emails": [
             "rmk.mehta@gmail.com"
@@ -3396,13 +3306,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "Node but lacks hands-on in MongoDB",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -3593,13 +3496,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "Node but lacks hands-on in MongoDB",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/rohanmehta",
                 "source": "notes",
@@ -3608,24 +3504,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/rohanmehta.",
+                "value": "github.com/rohanmehta",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Remote and is open to relocation",
+                "value": "Remote",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "1e5262c8-35c4-44db-b37d-d5fd4daa70da",
+        "candidate_id": "fa927987-7080-49f0-9ff4-c23d05cca24a",
         "full_name": "Kiran Rao",
         "emails": [
             "kiran.rao99@gmail.com"
@@ -3705,7 +3611,7 @@
                 ]
             },
             {
-                "name": "and Python",
+                "name": "Python",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -3719,18 +3625,11 @@
                 "start": null,
                 "end": null,
                 "summary": null
-            },
-            {
-                "company": "Wipro",
-                "title": "SW Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
             }
         ],
         "education": [
             {
-                "institution": "BITS with a good academic background and holds an AWS Certified Solutions Architect certification",
+                "institution": "BITS",
                 "degree": "B.Tech",
                 "field": null,
                 "end_year": null
@@ -3942,7 +3841,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Python",
+                "value": "Python",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -3956,7 +3855,7 @@
             },
             {
                 "field": "education.institution",
-                "value": "BITS with a good academic background and holds an AWS Certified Solutions Architect certification",
+                "value": "BITS",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -3970,24 +3869,35 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/kiranrao.",
+                "value": "github.com/kiranrao",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Chennai and is not open to relocation",
+                "value": "Chennai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.77
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85,
+            "education": 0.6
+        },
+        "overall_confidence": 0.87
     },
     {
-        "candidate_id": "4c462f61-e433-4efa-8d13-01cb90f587b4",
+        "candidate_id": "0f28a050-95cb-4477-b1ff-596c54680947",
         "full_name": "Pooja Nair",
         "emails": [
             "pooja.nair@outlook.com"
@@ -4013,8 +3923,7 @@
                 "name": "Spring Boot",
                 "confidence": 0.85,
                 "sources": [
-                    "ats",
-                    "notes"
+                    "ats"
                 ]
             },
             {
@@ -4044,47 +3953,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "include Java",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Python",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "React",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "and Node",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "HCLTech",
                 "title": "Senior Software Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "HCLTech",
-                "title": "Sr. SW Engineer",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -4282,41 +4156,6 @@
                 "confidence": 0.6
             },
             {
-                "field": "skills",
-                "value": "include Java",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Spring Boot",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Python",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "React",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "and Node",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/poojanair",
                 "source": "notes",
@@ -4325,24 +4164,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/poojanair.",
+                "value": "github.com/poojanair",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Hyd and is open to relocation",
+                "value": "Hyd",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.77
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.89
     },
     {
-        "candidate_id": "24abf6b5-aad4-4317-acb2-b12f85f583c6",
+        "candidate_id": "196c1b92-b969-448b-a957-7377b4aabcc6",
         "full_name": "Manish Tiwari",
         "emails": [
             "manish.t@gmail.com"
@@ -4398,19 +4247,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "SQL but lacks hands-on in MongoDB",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Tech Mahindra",
-                "title": "SDE I",
+                "title": "Software Engineer I",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -4594,13 +4436,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "SQL but lacks hands-on in MongoDB",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/manishtiwari",
                 "source": "notes",
@@ -4609,24 +4444,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/manishtiwari.",
+                "value": "github.com/manishtiwari",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Pune and is open to relocation",
+                "value": "Pune",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "c5a3468c-624c-49f6-9ad6-e20ad4bf88e2",
+        "candidate_id": "3d5b17dd-2fcb-438b-b3b2-9e759092fd0d",
         "full_name": "Divya Joshi",
         "emails": [
             "divya.joshi@yahoo.com"
@@ -4706,7 +4551,7 @@
                 ]
             },
             {
-                "name": "and K8s",
+                "name": "Kubernetes",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -4716,7 +4561,7 @@
         "experience": [
             {
                 "company": "Cognizant",
-                "title": "SDE II",
+                "title": "Software Engineer II",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -4724,7 +4569,7 @@
         ],
         "education": [
             {
-                "institution": "SRM with a good academic background and holds an AWS Certified Solutions Architect certification",
+                "institution": "SRM",
                 "degree": "B.Tech",
                 "field": null,
                 "end_year": null
@@ -4936,7 +4781,7 @@
             },
             {
                 "field": "skills",
-                "value": "and K8s",
+                "value": "Kubernetes",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -4950,7 +4795,7 @@
             },
             {
                 "field": "education.institution",
-                "value": "SRM with a good academic background and holds an AWS Certified Solutions Architect certification",
+                "value": "SRM",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -4964,24 +4809,35 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/divyajoshi.",
+                "value": "github.com/divyajoshi",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Bangalore and is not open to relocation",
+                "value": "Bangalore",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.77
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85,
+            "education": 0.6
+        },
+        "overall_confidence": 0.87
     },
     {
-        "candidate_id": "3f8342c6-42c5-4f77-933e-8e41b93bc262",
+        "candidate_id": "3b7a2a85-552f-4606-a19a-72613e6a3531",
         "full_name": "Karthik Natarajan",
         "emails": [
             "knatarajan@gmail.com"
@@ -5036,13 +4892,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "Python Prog but lacks hands-on in Sys Design",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -5240,13 +5089,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "Python Prog but lacks hands-on in Sys Design",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/karthiknatarajan",
                 "source": "notes",
@@ -5255,24 +5097,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/karthiknatarajan.",
+                "value": "github.com/karthiknatarajan",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Hyd and is not open to relocation",
+                "value": "Hyd",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "fb69d3bb-1a0c-4466-a465-e0bcb22f59e2",
+        "candidate_id": "84ca1aeb-66f2-4a0f-a14f-fde16aed0f9f",
         "full_name": "Meera Menon",
         "emails": [
             "meera.menon@hotmail.com"
@@ -5346,7 +5198,7 @@
                 ]
             },
             {
-                "name": "and Agile",
+                "name": "Agile",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -5569,7 +5421,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Agile",
+                "value": "Agile",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -5583,24 +5435,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/meeramenon.",
+                "value": "github.com/meeramenon",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Bangalore and is not open to relocation",
+                "value": "Bangalore",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "2f277884-c465-4fbf-98bf-539756a4d7e1",
+        "candidate_id": "47bdcf12-a0e7-4b90-aaab-b3e0b506a743",
         "full_name": "Pradeep Kumar",
         "emails": [
             "pradeep.k.dev@gmail.com"
@@ -5655,13 +5517,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "Java but lacks hands-on in React",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -5866,13 +5721,6 @@
                 "confidence": 0.6
             },
             {
-                "field": "skills",
-                "value": "Java but lacks hands-on in React",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/pradeepkumar",
                 "source": "notes",
@@ -5881,24 +5729,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/pradeepkumar.",
+                "value": "github.com/pradeepkumar",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Remote and is open to relocation",
+                "value": "Remote",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.8
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.9
     },
     {
-        "candidate_id": "1b7af96e-578b-43d1-9ebf-b94f99046d36",
+        "candidate_id": "f567799c-5341-4a28-9180-8f3311402af2",
         "full_name": "Sunita Sharma",
         "emails": [
             "sunita.sharma@gmail.com"
@@ -5954,53 +5812,11 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "are K8s",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "React",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "C++",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Agile",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "and Python Prog",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Google",
-                "title": "Frontend Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "Google LLC",
                 "title": "Frontend Engineer",
                 "start": null,
                 "end": null,
@@ -6185,41 +6001,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "are K8s",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "React",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "C++",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Agile",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "and Python Prog",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/sunitasharma",
                 "source": "notes",
@@ -6228,17 +6009,27 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/sunitasharma.",
+                "value": "github.com/sunitasharma",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.79
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.93
     },
     {
-        "candidate_id": "500f4e8b-ce98-4773-9c76-73ab6a9db4bf",
+        "candidate_id": "bf3a3443-d07c-444a-9901-ccb945aafa3c",
         "full_name": "Yash Agarwal",
         "emails": [
             "yash.agarwal@yahoo.com"
@@ -6312,7 +6103,7 @@
                 ]
             },
             {
-                "name": "and Node",
+                "name": "Node.js",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -6322,14 +6113,7 @@
         "experience": [
             {
                 "company": "Microsoft",
-                "title": "Backend Developer",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "Microsoft India Pvt. Ltd.",
-                "title": "Backend Developer",
+                "title": "Backend Engineer",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -6542,7 +6326,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Node",
+                "value": "Node.js",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -6556,24 +6340,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/yashagarwal.",
+                "value": "github.com/yashagarwal",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Pune and is open to relocation",
+                "value": "Pune",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "2ba60c40-baef-40a7-898a-8a3d40cf2589",
+        "candidate_id": "c018026d-fe79-45da-bf7f-74f99645121a",
         "full_name": "Kavya Pillai",
         "emails": [
             "kavya.pillai@gmail.com"
@@ -6628,13 +6422,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "MongoDB but lacks hands-on in React",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -6832,13 +6619,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "MongoDB but lacks hands-on in React",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/kavyapillai",
                 "source": "notes",
@@ -6847,24 +6627,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/kavyapillai.",
+                "value": "github.com/kavyapillai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Hyd and is not open to relocation",
+                "value": "Hyd",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "addf95fe-ceb7-40ee-b1fb-cdf974cb1499",
+        "candidate_id": "1e92d0a4-e790-469e-8f0c-04e2c76fb64b",
         "full_name": "Manoj Bhat",
         "emails": [
             "manoj.bhat@outlook.com"
@@ -6950,7 +6740,7 @@
                 ]
             },
             {
-                "name": "and Agile",
+                "name": "Agile",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -6961,13 +6751,6 @@
             {
                 "company": "Zoho",
                 "title": "Software Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "Zoho",
-                "title": "SW Engineer",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -7180,7 +6963,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Agile",
+                "value": "Agile",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -7194,24 +6977,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/manojbhat.",
+                "value": "github.com/manojbhat",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Hyd and is not open to relocation",
+                "value": "Hyd",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "0b512297-3d8c-48ad-868b-d122c9f7732e",
+        "candidate_id": "bef890ad-6bfe-44a3-8bf6-85969973a9f0",
         "full_name": "Aishwarya Raman",
         "emails": [
             "aishwarya.r@gmail.com"
@@ -7267,54 +7060,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "include Spring Boot",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "SQL",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Agile",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "React",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "and AWS",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Freshworks",
                 "title": "Senior Software Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "Freshworks",
-                "title": "Sr. SW Engineer",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -7519,41 +7270,6 @@
                 "confidence": 0.6
             },
             {
-                "field": "skills",
-                "value": "include Spring Boot",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "SQL",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Agile",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "React",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "and AWS",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/aishwaryaraman",
                 "source": "notes",
@@ -7562,24 +7278,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/aishwaryaraman.",
+                "value": "github.com/aishwaryaraman",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Noida and is open to relocation",
+                "value": "Noida",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.77
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.9
     },
     {
-        "candidate_id": "1acd360b-c230-4164-a458-8b008cfa20cb",
+        "candidate_id": "3f385594-8720-42a8-84ef-a1c79f390243",
         "full_name": "Abhishek Singh",
         "emails": [
             "abhishek.singh@yahoo.co.in"
@@ -7635,19 +7361,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "Spring Boot but lacks hands-on in Sys Design",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "TCS",
-                "title": "SDE I",
+                "title": "Software Engineer I",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -7831,13 +7550,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "Spring Boot but lacks hands-on in Sys Design",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/abhisheksingh",
                 "source": "notes",
@@ -7846,24 +7558,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/abhisheksingh.",
+                "value": "github.com/abhisheksingh",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Chennai and is open to relocation",
+                "value": "Chennai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "6c193a9c-f877-46df-a52e-b65708820128",
+        "candidate_id": "30772f26-9cf8-45d0-8a75-81f4aec95116",
         "full_name": "Shreya Das",
         "emails": [
             "shreya.das@gmail.com"
@@ -7943,7 +7665,7 @@
                 ]
             },
             {
-                "name": "and Spring Boot",
+                "name": "Spring Boot",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -7953,7 +7675,7 @@
         "experience": [
             {
                 "company": "Infosys",
-                "title": "SDE II",
+                "title": "Software Engineer II",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -8166,7 +7888,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Spring Boot",
+                "value": "Spring Boot",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -8180,24 +7902,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/shreyadas.",
+                "value": "github.com/shreyadas",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Chennai and is open to relocation",
+                "value": "Chennai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "98b5b243-1db8-49d3-bd7e-ffc82da722a0",
+        "candidate_id": "12e3e1f8-f221-4503-9318-eb970a57049f",
         "full_name": "Vivek Nambiar",
         "emails": [
             "vivek.nambiar@hotmail.com"
@@ -8253,19 +7985,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "Python but lacks hands-on in React",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Flipkart",
-                "title": "SDE III",
+                "title": "Software Engineer III",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -8449,13 +8174,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "Python but lacks hands-on in React",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/viveknambiar",
                 "source": "notes",
@@ -8464,24 +8182,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/viveknambiar.",
+                "value": "github.com/viveknambiar",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Remote and is open to relocation",
+                "value": "Remote",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "36e76f44-1c2d-4a1a-a39f-8b4aecefc097",
+        "candidate_id": "527dd280-9efe-4f5a-85fc-624e8c48faeb",
         "full_name": "Ritu Yadav",
         "emails": [
             "ritu.yadav@gmail.com"
@@ -8561,7 +8289,7 @@
                 ]
             },
             {
-                "name": "and K8s",
+                "name": "Kubernetes",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -8791,7 +8519,7 @@
             },
             {
                 "field": "skills",
-                "value": "and K8s",
+                "value": "Kubernetes",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -8805,24 +8533,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/rituyadav.",
+                "value": "github.com/rituyadav",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Hyd and is not open to relocation",
+                "value": "Hyd",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "b652f9d1-a126-41c3-9b9b-43427b32649b",
+        "candidate_id": "e0d5c496-174c-48e1-b3d2-c635e55cdc66",
         "full_name": "Akash Jain",
         "emails": [
             "akash.jain@gmail.com"
@@ -8877,13 +8615,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "MongoDB but lacks hands-on in Spring Boot",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -9074,13 +8805,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "MongoDB but lacks hands-on in Spring Boot",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/akashjain",
                 "source": "notes",
@@ -9089,24 +8813,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/akashjain.",
+                "value": "github.com/akashjain",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Remote and is open to relocation",
+                "value": "Remote",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "87aee17d-b5d0-46bc-9b04-346d02f82684",
+        "candidate_id": "37e513a7-381d-41e1-84ae-2e3405ce2361",
         "full_name": "Nidhi Kapoor",
         "emails": [
             "nidhi.kapoor@yahoo.com"
@@ -9180,7 +8914,7 @@
                 ]
             },
             {
-                "name": "and K8s",
+                "name": "Kubernetes",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -9403,7 +9137,7 @@
             },
             {
                 "field": "skills",
-                "value": "and K8s",
+                "value": "Kubernetes",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -9417,24 +9151,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/nidhikapoor.",
+                "value": "github.com/nidhikapoor",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Chennai and is not open to relocation",
+                "value": "Chennai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "6e6d1c83-1e95-4a1a-8b25-28af68694b85",
+        "candidate_id": "8ef0afe9-2934-4ce2-b1b5-ea2b3daa02b3",
         "full_name": "Sandeep Mishra",
         "emails": [
             "sandeep.mishra@outlook.com"
@@ -9489,41 +9233,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "include SQL",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Python",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "React",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Agile",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "and Node",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -9714,41 +9423,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "include SQL",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Python",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "React",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Agile",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "and Node",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/sandeepmishra",
                 "source": "notes",
@@ -9757,24 +9431,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/sandeepmishra.",
+                "value": "github.com/sandeepmishra",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Bangalore and is open to relocation",
+                "value": "Bangalore",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "5776497d-6e4a-4b68-91a4-a0444e896261",
+        "candidate_id": "cc711f73-e292-4ff9-b19c-33b00267ddc6",
         "full_name": "Anjali Saxena",
         "emails": [
             "anjali.saxena@gmail.com"
@@ -9830,19 +9514,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "Sys Design but lacks hands-on in Python",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Tech Mahindra",
-                "title": "Backend Developer",
+                "title": "Backend Engineer",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -10026,13 +9703,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "Sys Design but lacks hands-on in Python",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/anjalisaxena",
                 "source": "notes",
@@ -10041,17 +9711,27 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/anjalisaxena.",
+                "value": "github.com/anjalisaxena",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.82
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.93
     },
     {
-        "candidate_id": "528c3980-cca7-44ff-8f4f-d31108e3dbb3",
+        "candidate_id": "8006fd38-8c56-4a23-a07f-89a60008de44",
         "full_name": "Naveen Kumar",
         "emails": [
             "naveen.kumar@hotmail.com"
@@ -10131,7 +9811,7 @@
                 ]
             },
             {
-                "name": "and Node",
+                "name": "Node.js",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -10354,7 +10034,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Node",
+                "value": "Node.js",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -10368,24 +10048,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/naveenkumar.",
+                "value": "github.com/naveenkumar",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Remote and is not open to relocation",
+                "value": "Remote",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "d7f07813-2774-4b4a-a6c5-b0e992e62ad4",
+        "candidate_id": "b64b4a32-b857-4034-b023-2b407cee0123",
         "full_name": "Swati Patil",
         "emails": [
             "swati.patil@gmail.com"
@@ -10441,13 +10131,6 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "React but lacks hands-on in Sys Design",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
@@ -10457,18 +10140,11 @@
                 "start": null,
                 "end": null,
                 "summary": null
-            },
-            {
-                "company": "IBM",
-                "title": "SW Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
             }
         ],
         "education": [
             {
-                "institution": "a Local Engineering College with a good academic background and holds a CKA certification",
+                "institution": "a Local Engineering College",
                 "degree": "B.Tech",
                 "field": null,
                 "end_year": null
@@ -10651,13 +10327,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "React but lacks hands-on in Sys Design",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "education.degree",
                 "value": "B.Tech",
                 "source": "notes",
@@ -10666,7 +10335,7 @@
             },
             {
                 "field": "education.institution",
-                "value": "a Local Engineering College with a good academic background and holds a CKA certification",
+                "value": "a Local Engineering College",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -10680,24 +10349,35 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/swatipatil.",
+                "value": "github.com/swatipatil",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Pune and is open to relocation",
+                "value": "Pune",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.8
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85,
+            "education": 0.6
+        },
+        "overall_confidence": 0.9
     },
     {
-        "candidate_id": "3883d6ff-a669-4b9d-9773-c3812dee5144",
+        "candidate_id": "e6b8c3ae-ca8b-403a-9a66-72138ff17cd4",
         "full_name": "Deepak Reddy",
         "emails": [
             "deepak.reddy@gmail.com"
@@ -10771,7 +10451,7 @@
                 ]
             },
             {
-                "name": "and Sys Design",
+                "name": "Sys Design",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -10782,13 +10462,6 @@
             {
                 "company": "Oracle",
                 "title": "Senior Software Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "Oracle",
-                "title": "Sr. SW Engineer",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -11001,7 +10674,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Sys Design",
+                "value": "Sys Design",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -11015,24 +10688,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/deepakreddy.",
+                "value": "github.com/deepakreddy",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Bangalore and is not open to relocation",
+                "value": "Bangalore",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "762f840d-c834-456f-8010-eac2454d426a",
+        "candidate_id": "1bef3d8d-c152-477c-8e82-ec466dcc669d",
         "full_name": "Harini Srinivasan",
         "emails": [
             "harini.s@yahoo.com"
@@ -11088,19 +10771,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "MongoDB but lacks hands-on in Python",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Cisco",
-                "title": "SDE I",
+                "title": "Software Engineer I",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -11277,13 +10953,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "MongoDB but lacks hands-on in Python",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/harinisrinivasan",
                 "source": "notes",
@@ -11292,24 +10961,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/harinisrinivasan.",
+                "value": "github.com/harinisrinivasan",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Chennai and is not open to relocation",
+                "value": "Chennai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.82
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "d51cffc3-0838-4249-8703-79dfc3daaaaf",
+        "candidate_id": "fb0c967e-4e43-4f20-80fc-ce91bf9fcb85",
         "full_name": "Suraj Shetty",
         "emails": [
             "suraj.shetty@outlook.com"
@@ -11389,7 +11068,7 @@
                 ]
             },
             {
-                "name": "and C++",
+                "name": "C++",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -11399,14 +11078,7 @@
         "experience": [
             {
                 "company": "Google",
-                "title": "SDE II",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "Google LLC",
-                "title": "SDE II",
+                "title": "Software Engineer II",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -11619,7 +11291,7 @@
             },
             {
                 "field": "skills",
-                "value": "and C++",
+                "value": "C++",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -11633,24 +11305,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/surajshetty.",
+                "value": "github.com/surajshetty",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Chennai and is open to relocation",
+                "value": "Chennai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "5b1246c9-9fe4-49e6-a6b4-3e13a0775d22",
+        "candidate_id": "1ac967b3-d519-4c7e-818a-246a78f6a87c",
         "full_name": "Gayatri Venkat",
         "emails": [
             "gayatri.v@gmail.com"
@@ -11706,60 +11388,18 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "are K8s",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "MongoDB",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "React",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Python Prog",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "and Agile",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Microsoft",
-                "title": "SDE III",
+                "title": "Software Engineer III",
                 "start": null,
                 "end": null,
                 "summary": null
             },
             {
-                "company": "Microsoft India Pvt. Ltd.",
-                "title": "SDE III",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "MSFT",
+                "company": "Microsoft",
                 "title": "n SDE III",
                 "start": null,
                 "end": null,
@@ -11972,41 +11612,6 @@
                 "confidence": 0.6
             },
             {
-                "field": "skills",
-                "value": "are K8s",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "MongoDB",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "React",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Python Prog",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "and Agile",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "education.degree",
                 "value": "B.Tech",
                 "source": "notes",
@@ -12029,17 +11634,28 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/gayatrivenkat.",
+                "value": "github.com/gayatrivenkat",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.76
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85,
+            "education": 0.6
+        },
+        "overall_confidence": 0.89
     },
     {
-        "candidate_id": "f8575cf1-2bba-4585-a7c8-2696ae7b3d0f",
+        "candidate_id": "c8e5c095-b4cc-411c-b99c-c7b37246d205",
         "full_name": "Ravi Teja",
         "emails": [
             "ravi.teja@gmail.com"
@@ -12065,7 +11681,8 @@
                 "name": "Java",
                 "confidence": 0.85,
                 "sources": [
-                    "ats"
+                    "ats",
+                    "notes"
                 ]
             },
             {
@@ -12113,13 +11730,6 @@
             },
             {
                 "name": "Sys Design",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "and Java",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -12349,7 +11959,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Java",
+                "value": "Java",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -12363,24 +11973,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/raviteja.",
+                "value": "github.com/raviteja",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Bangalore and is not open to relocation",
+                "value": "Bangalore",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "02986bcc-2d86-4a0b-9b14-72fc7235d9f2",
+        "candidate_id": "8c7d5cb2-c7f7-42a5-b68d-758423f76b99",
         "full_name": "Smriti Pandey",
         "emails": [
             "smriti.pandey@hotmail.com"
@@ -12435,13 +12055,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "React but lacks hands-on in SQL",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -12632,13 +12245,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "React but lacks hands-on in SQL",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/smritipandey",
                 "source": "notes",
@@ -12647,24 +12253,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/smritipandey.",
+                "value": "github.com/smritipandey",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Remote and is not open to relocation",
+                "value": "Remote",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "acf7d5ff-f8a2-4273-a0b5-27c39ae1198a",
+        "candidate_id": "f054c20b-d937-4a92-9239-46154ea3d804",
         "full_name": "Pratik Deshmukh",
         "emails": [
             "pratik.d@gmail.com"
@@ -12750,7 +12366,7 @@
                 ]
             },
             {
-                "name": "and Docker",
+                "name": "Docker",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -12994,7 +12610,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Docker",
+                "value": "Docker",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -13008,24 +12624,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/pratikdeshmukh.",
+                "value": "github.com/pratikdeshmukh",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Hyd and is not open to relocation",
+                "value": "Hyd",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.77
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.87
     },
     {
-        "candidate_id": "b6d3d6d9-cbd8-4597-842f-1c0551c06f77",
+        "candidate_id": "33b1b326-88ee-485a-ba30-acdc4f0135ec",
         "full_name": "Lakshmi Narayanan",
         "emails": [
             "lakshmi.n@yahoo.co.in"
@@ -13080,13 +12706,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "AWS but lacks hands-on in Python",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -13277,13 +12896,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "AWS but lacks hands-on in Python",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/lakshminarayanan",
                 "source": "notes",
@@ -13292,24 +12904,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/lakshminarayanan.",
+                "value": "github.com/lakshminarayanan",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Pune and is open to relocation",
+                "value": "Pune",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "3988363b-84bc-437d-8f2a-735fec20cd33",
+        "candidate_id": "3b70eb0c-1944-4d41-a594-b7535f98843b",
         "full_name": "Ashwin Gopal",
         "emails": [
             "ashwin.g@gmail.com"
@@ -13350,7 +12972,8 @@
                 "name": "MongoDB",
                 "confidence": 0.85,
                 "sources": [
-                    "ats"
+                    "ats",
+                    "notes"
                 ]
             },
             {
@@ -13387,19 +13010,12 @@
                 "sources": [
                     "notes"
                 ]
-            },
-            {
-                "name": "and MongoDB",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Infosys",
-                "title": "Backend Developer",
+                "title": "Backend Engineer",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -13612,7 +13228,7 @@
             },
             {
                 "field": "skills",
-                "value": "and MongoDB",
+                "value": "MongoDB",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -13626,24 +13242,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/ashwingopal.",
+                "value": "github.com/ashwingopal",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Gurgaon and is not open to relocation",
+                "value": "Gurgaon",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "09d0388d-3063-40f9-87e4-94b2cfc7e871",
+        "candidate_id": "0c0dc715-1ee8-4f7b-b3c3-cfe00f244eba",
         "full_name": "Radhika Menon",
         "emails": [
             "radhika.m@outlook.com"
@@ -13698,41 +13324,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "are AWS",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Docker",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Java",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Sys Design",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "and Python",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -13923,41 +13514,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "are AWS",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Docker",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Java",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Sys Design",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "and Python",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/radhikamenon",
                 "source": "notes",
@@ -13966,24 +13522,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/radhikamenon.",
+                "value": "github.com/radhikamenon",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Hyd and is not open to relocation",
+                "value": "Hyd",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "0474f98e-f856-44bb-8bf5-cd1166cd1bad",
+        "candidate_id": "a8b6d1a0-1a03-426a-9e5a-55f517fc2687",
         "full_name": "Vishal Thakur",
         "emails": [
             "vishal.t@gmail.com"
@@ -14039,26 +13605,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "Docker but lacks hands-on in Agile",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Swiggy",
                 "title": "Software Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "Swiggy",
-                "title": "SW Engineer",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -14270,13 +13822,6 @@
                 "confidence": 0.6
             },
             {
-                "field": "skills",
-                "value": "Docker but lacks hands-on in Agile",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "education.degree",
                 "value": "B.Tech",
                 "source": "notes",
@@ -14299,24 +13844,35 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/vishalthakur.",
+                "value": "github.com/vishalthakur",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Chennai and is open to relocation",
+                "value": "Chennai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85,
+            "education": 0.6
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "f03f2d01-9d07-4dc0-b40c-bcc0d5442ba0",
+        "candidate_id": "9d1b6bdf-f0d3-4efc-bfed-b23d167b8b82",
         "full_name": "Ankita Deshpande",
         "emails": [
             "ankita.d@gmail.com"
@@ -14402,7 +13958,7 @@
                 ]
             },
             {
-                "name": "and Sys Design",
+                "name": "Sys Design",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -14413,13 +13969,6 @@
             {
                 "company": "Zomato",
                 "title": "Senior Software Engineer",
-                "start": null,
-                "end": null,
-                "summary": null
-            },
-            {
-                "company": "Zomato",
-                "title": "Sr. SW Engineer",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -14632,7 +14181,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Sys Design",
+                "value": "Sys Design",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -14646,24 +14195,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/ankitadeshpande.",
+                "value": "github.com/ankitadeshpande",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Noida and is open to relocation",
+                "value": "Noida",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "dcf916a8-b0dd-45db-91d7-049f04a5e868",
+        "candidate_id": "69acb924-d64b-473b-bcd9-b1df770b87c2",
         "full_name": "Sameer Kulkarni",
         "emails": [
             "sameer.kulkarni@hotmail.com"
@@ -14719,19 +14278,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "Agile but lacks hands-on in AWS",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Wipro",
-                "title": "SDE I",
+                "title": "Software Engineer I",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -14908,13 +14460,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "Agile but lacks hands-on in AWS",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/sameerkulkarni",
                 "source": "notes",
@@ -14923,24 +14468,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/sameerkulkarni.",
+                "value": "github.com/sameerkulkarni",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Bangalore and is not open to relocation",
+                "value": "Bangalore",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.82
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "15b1d45d-453c-45df-b699-3dd15a91741a",
+        "candidate_id": "c8e3db46-2855-43c6-8c39-7e1941064e6d",
         "full_name": "Megha Soni",
         "emails": [
             "megha.soni@yahoo.com"
@@ -14987,7 +14542,8 @@
                 "name": "Java",
                 "confidence": 0.85,
                 "sources": [
-                    "ats"
+                    "ats",
+                    "notes"
                 ]
             },
             {
@@ -15024,19 +14580,12 @@
                 "sources": [
                     "notes"
                 ]
-            },
-            {
-                "name": "and Java",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "HCLTech",
-                "title": "SDE II",
+                "title": "Software Engineer II",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -15249,7 +14798,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Java",
+                "value": "Java",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -15263,24 +14812,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/meghasoni.",
+                "value": "github.com/meghasoni",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Gurgaon and is not open to relocation",
+                "value": "Gurgaon",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.78
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.88
     },
     {
-        "candidate_id": "07628720-4075-4ff8-a7d0-cb80c60e8865",
+        "candidate_id": "9106e8b8-3771-4738-bd1f-5b8d38a87989",
         "full_name": "Tarun Chawla",
         "emails": [
             "tarun.chawla@gmail.com"
@@ -15336,19 +14895,12 @@
                 "sources": [
                     "ats"
                 ]
-            },
-            {
-                "name": "React but lacks hands-on in K8s",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
             }
         ],
         "experience": [
             {
                 "company": "Tech Mahindra",
-                "title": "SDE III",
+                "title": "Software Engineer III",
                 "start": null,
                 "end": null,
                 "summary": null
@@ -15532,13 +15084,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "React but lacks hands-on in K8s",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/tarunchawla",
                 "source": "notes",
@@ -15547,24 +15092,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/tarunchawla.",
+                "value": "github.com/tarunchawla",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Gurgaon and is not open to relocation",
+                "value": "Gurgaon",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.81
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "13721549-3c51-4ec7-8359-287c48957cc6",
+        "candidate_id": "7b25eea7-ddfc-40cf-8c8c-1e987e841bbb",
         "full_name": "Sonal Rane",
         "emails": [
             "sonal.rane@gmail.com"
@@ -15611,8 +15166,7 @@
                 "name": "React",
                 "confidence": 0.85,
                 "sources": [
-                    "ats",
-                    "notes"
+                    "ats"
                 ]
             },
             {
@@ -15620,34 +15174,6 @@
                 "confidence": 0.85,
                 "sources": [
                     "ats"
-                ]
-            },
-            {
-                "name": "are Python",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Kubernetes",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "Sys Design",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
-                ]
-            },
-            {
-                "name": "and Docker",
-                "confidence": 0.6,
-                "sources": [
-                    "notes"
                 ]
             }
         ],
@@ -15838,41 +15364,6 @@
                 "confidence": 0.65
             },
             {
-                "field": "skills",
-                "value": "are Python",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Kubernetes",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "React",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "Sys Design",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
-                "field": "skills",
-                "value": "and Docker",
-                "source": "notes",
-                "method": "Regex Extraction",
-                "confidence": 0.6
-            },
-            {
                 "field": "links.linkedin",
                 "value": "linkedin.com/in/sonalrane",
                 "source": "notes",
@@ -15881,24 +15372,34 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/sonalrane.",
+                "value": "github.com/sonalrane",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Chennai and is open to relocation",
+                "value": "Chennai",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.79
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85
+        },
+        "overall_confidence": 0.92
     },
     {
-        "candidate_id": "c868c7e8-97de-403c-bf67-fa41fe28973f",
+        "candidate_id": "20ede62c-f68b-480d-8d63-5ab66ef1b9c1",
         "full_name": "Karan Malhotra",
         "emails": [
             "karan.m@outlook.com"
@@ -15978,7 +15479,7 @@
                 ]
             },
             {
-                "name": "and Node",
+                "name": "Node.js",
                 "confidence": 0.6,
                 "sources": [
                     "notes"
@@ -15996,7 +15497,7 @@
         ],
         "education": [
             {
-                "institution": "Manipal with a good academic background and holds a Scrum Master certification",
+                "institution": "Manipal",
                 "degree": "B.Tech",
                 "field": null,
                 "end_year": null
@@ -16229,7 +15730,7 @@
             },
             {
                 "field": "skills",
-                "value": "and Node",
+                "value": "Node.js",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -16243,7 +15744,7 @@
             },
             {
                 "field": "education.institution",
-                "value": "Manipal with a good academic background and holds a Scrum Master certification",
+                "value": "Manipal",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
@@ -16257,20 +15758,31 @@
             },
             {
                 "field": "links.github",
-                "value": "github.com/karanmalhotra.",
+                "value": "github.com/karanmalhotra",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             },
             {
                 "field": "location.city",
-                "value": "Bangalore and is open to relocation",
+                "value": "Bangalore",
                 "source": "notes",
                 "method": "Regex Extraction",
                 "confidence": 0.6
             }
         ],
-        "field_confidence": {},
-        "overall_confidence": 0.76
+        "field_confidence": {
+            "full_name": 0.9,
+            "emails": 0.95,
+            "phones": 0.95,
+            "experience": 0.9,
+            "headline": 0.9,
+            "location": 0.85,
+            "years_experience": 0.85,
+            "skills": 0.85,
+            "links": 0.85,
+            "education": 0.6
+        },
+        "overall_confidence": 0.86
     }
 ]

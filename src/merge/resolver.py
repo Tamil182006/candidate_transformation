@@ -1,13 +1,15 @@
 from copy import deepcopy
-
 from models.canonical_profile import CanonicalProfile
-
 from utils.constants import SOURCE_PRIORITY
+from normalization.skills import normalize_skill
 from utils.helpers import (
     remove_duplicates,
     average
 )
-
+from merge.canonicalizer import (
+    canonical_company,
+    canonical_title
+)
 
 class Resolver:
     """
@@ -22,6 +24,47 @@ class Resolver:
     # -----------------------------------------------------
     # Public API
     # -----------------------------------------------------
+    def canonical_value(self, field, value):
+
+        if value is None:
+            return ""
+
+        value = str(value).strip()
+
+        if field.startswith("experience.company"):
+            return canonical_company(value).lower()
+
+        if field.startswith("experience.title"):
+            return canonical_title(value).lower()
+
+        if field == "headline":
+            return canonical_title(value).lower()
+
+        if field == "skills":
+            return normalize_skill(value).lower()
+
+        return value.lower()
+    
+    
+    
+    def compute_field_confidence(
+        self,
+        profile
+    ):
+
+        field_scores = {}
+
+        for item in profile.provenance:
+
+            field = item.field.split(".")[0]
+
+            current = field_scores.get(field, 0)
+
+            if item.confidence > current:
+
+                field_scores[field] = item.confidence
+
+        profile.field_confidence = field_scores
 
     def merge(self, records):
 
@@ -43,7 +86,13 @@ class Resolver:
 
         self.merge_provenance(profile, records)
 
-        self.compute_overall_confidence(profile)
+        self.compute_field_confidence(
+            profile
+        )
+
+        self.compute_overall_confidence(
+            profile
+        )
 
         return profile
 
@@ -231,9 +280,11 @@ class Resolver:
 
                 links.portfolio = record.links.portfolio
 
-            links.other.extend(
-                record.links.other
-            )
+            if record.links.other:
+
+                links.other.extend(
+                    record.links.other
+                )
 
         links.other = remove_duplicates(
             links.other
@@ -256,11 +307,19 @@ class Resolver:
 
             for skill in record.skills:
 
-                key = skill.name.lower()
+                canonical = normalize_skill(skill.name)
+
+                if not canonical:
+                    continue
+
+                key = canonical.lower()
 
                 if key not in merged:
 
-                    merged[key] = deepcopy(skill)
+                    new_skill = deepcopy(skill)
+                    new_skill.name = canonical
+
+                    merged[key] = new_skill
 
                 else:
 
@@ -277,11 +336,7 @@ class Resolver:
                         skill.confidence
                     )
 
-        return list(
-            merged.values()
-        )
-
-        pass
+        return list(merged.values())
 
     def merge_experience(
         self,
@@ -297,20 +352,30 @@ class Resolver:
 
             for exp in record.experience:
 
-                key = (
-                    exp.company,
+                company = canonical_company(
+                    exp.company
+                )
+
+                title = canonical_title(
                     exp.title
                 )
 
-                if key in seen:
+                key = (
+                    (company or "").strip().lower(),
+                    (title or "").strip().lower()
+                )
 
+                if key in seen:
                     continue
 
                 seen.add(key)
 
-                merged.append(
-                    deepcopy(exp)
-                )
+                new_exp = deepcopy(exp)
+
+                new_exp.company = company
+                new_exp.title = title
+
+                merged.append(new_exp)
 
         profile.experience = merged
 
@@ -330,10 +395,10 @@ class Resolver:
             for edu in record.education:
 
                 key = (
-                    edu.institution,
-                    edu.degree
+                    (edu.institution or "").strip().lower(),
+                    (edu.degree or "").strip().lower()
                 )
-
+                
                 if key in seen:
 
                     continue
@@ -363,19 +428,66 @@ class Resolver:
         profile.provenance = provenance
 
     def compute_overall_confidence(
-        
         self,
         profile
     ):
 
+        if not profile.provenance:
+
+            profile.overall_confidence = 0.0
+            return
+
         scores = [
-
-            item.confidence
-
-            for item in profile.provenance
-
+            p.confidence
+            for p in profile.provenance
         ]
 
-        profile.overall_confidence = average(
-            scores
+        base = sum(scores) / len(scores)
+
+        # -------------------------------
+        # Agreement Bonus
+        # -------------------------------
+
+        agreement_bonus = 0
+
+        grouped = {}
+
+        for item in profile.provenance:
+
+            key = (
+                item.field,
+                self.canonical_value(
+                    item.field,
+                    item.value
+                )
+            )
+
+            grouped.setdefault(
+                key,
+                set()
+            ).add(item.source)
+
+        for sources in grouped.values():
+
+            if len(sources) >= 2:
+
+                agreement_bonus += 0.02
+
+            if len(sources) == 3:
+
+                agreement_bonus += 0.03
+        
+        agreement_bonus = min(
+            agreement_bonus,
+            0.10
+        )
+
+        overall = min(
+            base + agreement_bonus,
+            1.0
+        )
+
+        profile.overall_confidence = round(
+            overall,
+            2
         )

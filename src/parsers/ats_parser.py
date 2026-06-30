@@ -24,6 +24,7 @@ from merge.provenance import add_provenance
 from utils.constants import SOURCE_CONFIDENCE
 from utils.logger import logger
 from utils.helpers import safe_get
+from utils.error_handler import ErrorCollector
 
 
 class ATSParser:
@@ -34,6 +35,7 @@ class ATSParser:
 
     def __init__(self, file_path):
         self.file_path = file_path
+        self.error_handler = ErrorCollector()
 
     def load_file(self):
         """
@@ -60,7 +62,14 @@ class ATSParser:
 
         except Exception as e:
 
-            logger.error(f"Error loading ATS JSON: {e}")
+            logger.error(...)
+
+            self.error_handler.add_error(
+                source="csv",
+                message="Failed parsing record",
+                candidate=index,
+                exception=e
+            )
 
         return []
 

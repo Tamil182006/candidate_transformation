@@ -77,3 +77,72 @@
 2026-06-30 15:19:58,407 | INFO | Successfully generated 50 canonical profiles.
 2026-06-30 15:19:58,424 | INFO | Loaded projection config: ../config/custom.json
 2026-06-30 15:19:58,473 | INFO | Successfully wrote 50 profile(s) to ../output/custom_output.json
+2026-06-30 20:35:49,318 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 20:35:49,319 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 20:37:39,621 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 20:37:39,621 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 20:37:39,658 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 20:37:39,677 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 20:37:39,678 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 20:37:39,681 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 20:37:39,682 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 20:37:39,683 | INFO | Found 50 candidate blocks.
+2026-06-30 20:37:39,684 | ERROR | Failed parsing candidate 1: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,686 | ERROR | Failed parsing candidate 3: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,687 | ERROR | Failed parsing candidate 5: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,688 | ERROR | Failed parsing candidate 8: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,688 | ERROR | Failed parsing candidate 9: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,688 | ERROR | Failed parsing candidate 10: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,688 | ERROR | Failed parsing candidate 12: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,689 | ERROR | Failed parsing candidate 15: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,690 | ERROR | Failed parsing candidate 17: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,691 | ERROR | Failed parsing candidate 20: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,691 | ERROR | Failed parsing candidate 22: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,692 | ERROR | Failed parsing candidate 25: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,693 | ERROR | Failed parsing candidate 27: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,694 | ERROR | Failed parsing candidate 29: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,694 | ERROR | Failed parsing candidate 32: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,695 | ERROR | Failed parsing candidate 34: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,696 | ERROR | Failed parsing candidate 36: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,696 | ERROR | Failed parsing candidate 38: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,698 | ERROR | Failed parsing candidate 40: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,698 | ERROR | Failed parsing candidate 42: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,699 | ERROR | Failed parsing candidate 45: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,699 | ERROR | Failed parsing candidate 47: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,700 | ERROR | Failed parsing candidate 50: name 'normalize_skill' is not defined
+2026-06-30 20:37:39,700 | INFO | Parsed 27 recruiter note(s).
+2026-06-30 20:37:39,715 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 20:37:39,740 | INFO | Successfully wrote 50 profile(s) to ../output/default_output.json
+2026-06-30 20:45:17,255 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 20:45:17,255 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 20:45:17,263 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 20:45:17,279 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 20:45:17,280 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 20:45:17,283 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 20:45:17,283 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 20:45:17,284 | INFO | Found 50 candidate blocks.
+2026-06-30 20:45:17,296 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 20:45:17,313 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 20:45:17,343 | INFO | Successfully wrote 50 profile(s) to ../output/default_output.json
+2026-06-30 21:01:36,487 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 21:01:36,488 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 21:01:36,499 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 21:01:36,520 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 21:01:36,522 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 21:01:36,528 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 21:01:36,529 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 21:01:36,530 | INFO | Found 50 candidate blocks.
+2026-06-30 21:01:36,550 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 21:01:36,578 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 21:01:36,599 | INFO | Successfully wrote 4 profile(s) to ../output/default_output.json
+2026-06-30 21:05:06,613 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 21:05:06,613 | INFO | Starting Candidate Transformation Pipeline...
+2026-06-30 21:05:06,624 | INFO | Loaded CSV file: ../inputs/recruiter.csv
+2026-06-30 21:05:06,647 | INFO | Parsed 50 candidate(s) from CSV.
+2026-06-30 21:05:06,648 | INFO | Loaded ATS JSON: ../inputs/ats.json
+2026-06-30 21:05:06,655 | INFO | Parsed 50 candidate(s) from ATS.
+2026-06-30 21:05:06,656 | INFO | Loaded recruiter notes: ../inputs/recruiter_notes.txt
+2026-06-30 21:05:06,657 | INFO | Found 50 candidate blocks.
+2026-06-30 21:05:06,676 | INFO | Parsed 50 recruiter note(s).
+2026-06-30 21:05:06,704 | INFO | Successfully generated 50 canonical profiles.
+2026-06-30 21:05:06,749 | INFO | Successfully wrote 50 profile(s) to ../output/default_output.json
